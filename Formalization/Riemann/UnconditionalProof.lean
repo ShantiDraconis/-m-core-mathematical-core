@@ -1,3 +1,11 @@
+import ATK.MCNFFalta
+import ATK.MCNFParameterRecovery
+import ATK.ClosedMathCEZ
+import ATK.ClosedMathToro
+import ATK.EspectroToro
+import ATK.Projetores
+import ATK.JensenTuran
+import ATK.GramExato
 import ATK.Reformulacoes
 import ATK.RHTerminal
 import ATK.ZeroClasses.Unilateral
@@ -50,6 +58,16 @@ theorem FINAL_ROOT_of_routes {P Q R S T U : Prop}
   · exact ht h
   · exact hu h
 
+/-- MCNF strict-cycle elimination for any covered bad configuration. -/
+theorem eliminate_family {A : Type*} (bad : A → Prop) (d : A → ℝ)
+    (positive : ∀ x, bad x → 0 < d x)
+    (cycle : ∀ x, bad x → ∃ q : ℝ, q < 1 ∧ d x ≤ q * d x) :
+    ∀ x, ¬ bad x := by
+  intro x hx
+  obtain ⟨q, hq, hc⟩ := cycle x hx
+  have hz := ATK.MCNF.strict_cycle (le_of_lt (positive x hx)) hq hc
+  exact (ne_of_gt (positive x hx)) hz
+
 end MCore.RH.UnconditionalProof
 
 #print axioms MCore.RH.UnconditionalProof.producer_iff_rh
@@ -57,3 +75,5 @@ end MCore.RH.UnconditionalProof
 #print axioms MCore.RH.UnconditionalProof.merge_alternative
 
 #print axioms MCore.RH.UnconditionalProof.FINAL_ROOT_of_routes
+
+#print axioms MCore.RH.UnconditionalProof.eliminate_family
