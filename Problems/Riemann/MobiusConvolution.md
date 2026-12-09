@@ -1,0 +1,3 @@
+# Arithmetic convolution and exact truncation defect
+PROVED_IN_TEXT identities; convergence OPEN.
+For N≥2 let w_N(d)=max(0,1-log d/log N) and M_N(s)=Σ_{d≤N} μ(d)w_N(d)d^(-s). For Re s>1, ζ(s)M_N(s)=Σ a_N(m)m^(-s), a_N(m)=Σ_{d|m,d≤N} μ(d)w_N(d). For 1<m≤N, all divisors occur and Σ μ(d)=0, Σ μ(d)log d=-Λ(m), by differentiating the divisor identity or prime factorization. Hence a_N(m)=Λ(m)/log N, and a_N(1)=1. For m>N the exact defect is the truncated divisor sum above. This identity is not a convergent Dirichlet series assertion on Re s=1/2. Bounding the critical-line weighted L² error remains OPEN. In particular the low-index coefficients alone do not control the tail.
