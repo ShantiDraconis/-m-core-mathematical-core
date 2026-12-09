@@ -1,0 +1,3 @@
+# MC-RH-011 — Direct Möbius truncation
+Status: PROVED_IN_TEXT identities; critical-line convergence OPEN.
+For Q_N(s)=Σ_{n≤N} μ(n)n^{-s}, absolute convergence in Re s>1 permits multiplication by ζ(s). The coefficient b_N(m)=Σ_{d|m,d≤N} μ(d) is 1 at m=1 and zero for 1<m≤N by Möbius inversion. Hence ζ(s)Q_N(s)-1=Σ_{m>N} b_N(m)m^{-s} in Re s>1. For m>N, b_N(m)=-Σ_{d|m,d>N} μ(d), so |b_N(m)|≤τ(m). For σ>1, absolute tail ≤Σ_{m>N}τ(m)m^{-σ}; for 1<a<σ this is ≤N^{a-σ}ζ(a)^2. This proves uniform convergence on Re s≥σ>1, not on Re s=1/2. Direct truncation need not outperform smoothed truncation in the critical-line weighted norm. No RH proof or kernel certification is claimed.
