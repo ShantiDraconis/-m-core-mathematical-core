@@ -1,15 +1,16 @@
 import ATK.Reformulacoes
+import ATK.RHTerminal
+import ATK.ZeroClasses.Unilateral
+import ATK.ZeroClasses.PontesRH
 
 /-!
-# Independent classical RH proof target
-Tiago Fagliari / Shanti Draconis — M-Core.
-
-This file consolidates the exact terminal obligation. It does not claim
-a proof of RH. Historical routes: Gram, Bagchi, BCF, balanced Möbius,
-weighted rates and compact zero exclusion. None supplies a verified
-unconditional inhabitant of the obligation below.
+# Unified independent RH endpoint
+All historical routes are alternatives, not additional obligations.
+Gram certificates, compact Euler–Maclaurin exclusion, height induction,
+and unilateral Mertens bounds converge on the classical proposition.
+The sole canonical outstanding obligation is Producer.
+No independent inhabitant is established here.
 -/
-
 namespace MCore.RH.UnconditionalProof
 
 def Producer : Prop :=
@@ -22,13 +23,18 @@ theorem producer_iff_rh : Producer ↔ _root_.RiemannHypothesis :=
 theorem terminal_of_producer (h : Producer) : _root_.RiemannHypothesis :=
   producer_iff_rh.mp h
 
--- Exact outstanding obligation: a theorem of type Producer with no
--- additional assumptions. No axiom, sorry, or admit is introduced.
--- A proof of this obligation must precede the independent final_root.
--- Historical evidence: Problems/Riemann/HistoricalProducerDAG.md.
--- Status: OPEN_MATH; this source has not been newly compiled.
+theorem merge_alternative (P : Prop) (transport : P → _root_.RiemannHypothesis)
+    (h : P) : Producer :=
+  producer_iff_rh.mpr (transport h)
 
+-- Recovered concrete transports:
+-- ATK.RHTerminal.rh_iff_criterioEM / rh_iff_delta (check namespace).
+-- ATK.ZeroClasses.PontesRH.passo_iff_rh
+-- ATK.ZeroClasses.Unilateral.rh_of_mertens_le / rh_of_mertens_ge
+-- Historical source snapshots in Recovered/Archive.
+-- No proof of Producer, no independent final_root, no new kernel audit.
 end MCore.RH.UnconditionalProof
 
 #print axioms MCore.RH.UnconditionalProof.producer_iff_rh
 #print axioms MCore.RH.UnconditionalProof.terminal_of_producer
+#print axioms MCore.RH.UnconditionalProof.merge_alternative
