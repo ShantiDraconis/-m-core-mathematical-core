@@ -1,0 +1,2 @@
+# Residual convergence
+PROVED_IN_TEXT, not kernel certified. For finitely many nonnegative sequences, their sum tends to zero iff each tends to zero, by comparison and finite additivity of limits. If R_(n+1)≤qR_n+δ_n with 0≤q<1, R_n,δ_n≥0 and δ_n→0, iteration gives R_n≤q^n R_0+Σ q^(n-1-k)δ_k. Split the sum at a fixed K with δ_k≤ε(1-q) for k≥K; the finite prefix tends to zero and the tail is ≤ε. Thus R_n→0. Application to open problems requires independent proof of the hypotheses.
