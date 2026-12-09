@@ -33,8 +33,27 @@ theorem merge_alternative (P : Prop) (transport : P → _root_.RiemannHypothesis
 -- ATK.ZeroClasses.Unilateral.rh_of_mertens_le / rh_of_mertens_ge
 -- Historical source snapshots in Recovered/Archive.
 -- No proof of Producer, no independent final_root, no new kernel audit.
+/-- Alternative routes are sufficient individually, not jointly. -/
+theorem FINAL_ROOT_of_routes {P Q R S T U : Prop}
+    (hp : P → _root_.RiemannHypothesis)
+    (hq : Q → _root_.RiemannHypothesis)
+    (hr : R → _root_.RiemannHypothesis)
+    (hs : S → _root_.RiemannHypothesis)
+    (ht : T → _root_.RiemannHypothesis)
+    (hu : U → _root_.RiemannHypothesis)
+    (h : P ∨ Q ∨ R ∨ S ∨ T ∨ U) : _root_.RiemannHypothesis := by
+  rcases h with h | h | h | h | h | h
+  · exact hp h
+  · exact hq h
+  · exact hr h
+  · exact hs h
+  · exact ht h
+  · exact hu h
+
 end MCore.RH.UnconditionalProof
 
 #print axioms MCore.RH.UnconditionalProof.producer_iff_rh
 #print axioms MCore.RH.UnconditionalProof.terminal_of_producer
 #print axioms MCore.RH.UnconditionalProof.merge_alternative
+
+#print axioms MCore.RH.UnconditionalProof.FINAL_ROOT_of_routes
