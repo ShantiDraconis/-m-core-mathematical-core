@@ -1,0 +1,2 @@
+# MC-RH-016A — Inverse-free correction
+For the S,z defined in MultidirectionalGain.md, choose d=(zᵀz)/(zᵀSz) z when z≠0, else d=0. Exact gain Δ=||z||⁴/(zᵀSz)≥||z||²/tr(S). Since tr(S)≤K(1+1/√(N+1))² log 2≤4K log 2, Δ≥Σ|<r_N,phi_k>|²/(4K log 2). The open sufficient condition is ∃c>0,J≥1 ∀j≥J, N=2^j, Σ|<r_N,phi_k>|²≥4K log(2)c D_N,0/j. This implies harmonic contraction. The correction avoids inversion of S, not computation of the previous projection. PROVED_IN_TEXT identities only; correlation bound OPEN; no kernel verification.
