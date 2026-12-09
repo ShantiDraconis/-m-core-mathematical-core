@@ -1,0 +1,3 @@
+# MCNF-R04 — Explicit dyadic approximation
+Status: PROVED_IN_TEXT, classical model; not kernel certified.
+For f in H¹(0,1), let P_j be the orthogonal projection onto piecewise constants on intervals of length 2^{-j}, given by interval averages. The Poincaré–Wirtinger inequality on each interval gives ||f-P_j f||² ≤ 4^{-j}||f'||²/π² after summing. Hence the residual tends to zero. The majorant contracts by 1/4; the actual residual need not contract by that factor. For f(x)=x, direct integration gives ||f-P_j f||²=4^{-j}/12, so the actual ratio is exactly 1/4 in this example. This proof does not transfer to the Báez–Duarte spaces without an independent approximation estimate. No novelty or RH proof is claimed.
