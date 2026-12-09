@@ -1,0 +1,2 @@
+# Formalization
+No kernel verification is claimed here. Record exact theorem type, pinned Lean/Mathlib versions, build result, and transitive axiom audit. Reject sorryAx and unproved problem-specific axioms.
