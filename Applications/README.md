@@ -1,0 +1,2 @@
+# Applications
+All terminal problems remain open in this programme. RH: prove unconditional residual convergence; GRH: specify L-functions and prove zero location; P vs NP: universal lower bound; Navier–Stokes: global regularity or admissible counterexample; Hodge: rational algebraic cycles; Yang–Mills: quantum construction and positive mass gap; BSD: rank and leading coefficient; Beal: exclude primitive solutions. Each requires statement fidelity and independent proof.
