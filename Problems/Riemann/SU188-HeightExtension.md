@@ -1,0 +1,2 @@
+# SU188 — Height-dependent regional extension
+Assume an independently established zero-free height bound |gamma|>=T>=1/2 for every nontrivial zero. With |delta|<=1/2, a+|b|=2delta²-(|gamma|-|delta|)² <= 1/2-(T-1/2)². The SU187 pair formula therefore gives E(w)>0 for Im w>0 and Re w>=1/2-(T-1/2)². This is a conditional quantitative extension on the height bound, not RH. No specific numerical T certified here. Railway deployment 07a7e743-61dc-4b8f-9717-0fc707631fd8 reports SUCCESS and Lean 4.34.1 startup, but no theorem audit marker observed in the retrieved logs.
