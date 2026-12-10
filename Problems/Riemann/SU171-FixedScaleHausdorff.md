@@ -1,0 +1,5 @@
+# SU171 — Fixed-scale Hausdorff producer
+For F(w)=xi(1/2+sqrt(w)), F(0)>0 and F is entire. Choose a>0 with no zeros in |w|<a, possible by continuity. Set A=1/a. Under RH, the canonical product yields positive measure supported on [0,A], since every negative zero -r has r>=a. Conversely universal Hausdorff inequalities for b_j=a^j m_j yield a positive measure on [0,1], hence a Stieltjes representation of F'/F after rescaling, implying RH by SU155/SU170.
+An unconditional explicit disk can be obtained from the positive integral representation F(w)=sum a_n w^n: for a>0, |F(w)-F(0)|<=F(a)-F(0) on |w|<=a. Thus F(a)<2F(0) suffices. This reduces scale selection to a single real evaluation, not zero localization. The universal inequalities remain unproved.
+For fixed j,k the Hausdorff expression equals the coefficient functional on F'/F: sum_{i=0}^k binom(k,i) a^(j+i) [w^(j+i)] F'/F times (-1)^j. This follows from [w^n]F'/F=(-1)^n m_n. No positivity follows merely from positive coefficients of F.
+Status: proof in text; no Lean build or unconditional RH proof.
