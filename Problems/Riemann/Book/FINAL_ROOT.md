@@ -1,0 +1,317 @@
+# M-CORE — FINAL_ROOT
+## The Riemann Hypothesis: A Mathematical and Formal Research Compendium
+Tiago Fagliari — Shanti Draconis
+
+Research edition — FINAL_ROOT 0/1. The intended final edition 1/1 requires an unconditional proof. Historical numerical claims are not independently reproduced in this edition. Conditional transports are not proofs of their premises.
+
+## Contents
+1. UnifiedResearchArticle.md
+2. Papers/01-IntervalMoments.md
+3. Papers/02-LogarithmicHankel.md
+4. Papers/03-IndependentProducer.md
+5. Papers/04-FinalRoot.md
+6. Recovered/SU141-SU145-moment-transfer-audit.md
+7. Recovered/SU151-SU155-hankel-condensation.md
+8. Recovered/SU161-SU164-mcore-turan-bridge.md
+9. SU165-CoupledMomentReduction.md
+10. QuartetDiscriminant.md
+11. MinimalExternalZero.md
+12. FirstBlockObstruction.md
+13. PeriodicResidualCapture.md
+14. HistoricalProducerDAG.md
+
+
+---
+
+## Source chapter: UnifiedResearchArticle.md
+
+# Arithmetic Residual Energy, Gram Projections and Logarithmic Capture in the Báez–Duarte Criterion
+
+Tiago Fagliari — Shanti Draconis / M-Core
+
+## Abstract
+We consolidate finite Gram projection, arithmetic prefix interpolation, quantitative majorants and certificate transport. The remaining unconditional approximation theorem is open. This manuscript does not claim a proof of RH.
+
+## 1. Classical model
+In L²(0,∞), let chi=1_(0,1), rho_k(x)={1/(kx)}, and D_N=inf_c ||chi-sum_{k=1}^N c_k rho_k||². The Báez–Duarte criterion identifies RH with D_N→0. Finite Gram positivity follows from the jumps at reciprocal integers; the normal equations give D_N=1-bᵀG⁻¹b. Here b_k=(log k+1−gamma)/k.
+
+## 2. Restricted arithmetic realization
+Set phi_k(m)=(m mod k)/k, w_m=1/[m(m+1)]. These are the cell values of rho_k−rho_1/k. The restricted distance tends to zero iff the full distance does: subtract the tail coefficient A=sum c_k/k times rho_1 from any full approximant; |A| is bounded by the full residual norm because the tail is A/x. The resulting error is at most (1+||rho_1||) times the full error norm.
+
+## 3. Finite constrained producer
+For prefix n and K≥n+1, the functions −phi_k+(n+1)/k phi_(n+1) equal floor(m/k) for m≤n. Together with phi_(n+1) they span the prefix coordinates by triangularity. A fixed right inverse T_n of prefix evaluation P_n therefore exists. Correcting the optimal restricted approximant f_K by T_n P_n(1−f_K) gives zero prefix error and squared error ≤(1+||T_n||||P_n||)² D_K^restricted. See ConstrainedProducer.md and AsymptoticProducer.md. For coefficients c, the tail after M is bounded by (1+||c||_1)²/(M+1).
+
+## 4. Universal endpoint
+For any nonnegative decreasing distance sequence, convergence to zero is equivalent to attaining every positive dyadic threshold. Finite optimal coefficients then give the universal certificate proposition U: forall j, exists N,c, residualSq N c ≤ 2^(-j). ATK.Reformulacoes.rh_iff_certificados transports U to classical RH. This does not establish U.
+
+## 5. Recovered routes
+A: ExplicitGramRate identifies the concrete Gram residual and transports an all-N bound K/log(N+2).
+B: BCFExplicitLogBounds combines three logarithmic bounds; the bounds are required inputs.
+C: ExplicitCoefficientProducer consumes a coefficient table with vanishing L² error.
+MaterialRecovery (7 Oct 2026) composes these three routes. The logarithmic bound is sufficient, not asserted necessary for RH. Weighted modular FAR decay is another candidate; its concrete cancellation estimate remains open.
+
+## 6. Exact obstruction and research boundary
+Finite certificates, including the historical Arb N=256 enclosure, do not establish arbitrary precision. Raw Möbius prefix plus constant correction is obstructed by Mertens oscillation (FirstBlockObstruction.md). The constrained diagonal construction removes the finite prefix issue but its universal index existence remains equivalent to zero distance. No new analytic estimate establishing U is obtained here.
+
+## 7. Formalization and reproducibility
+Historical sources are in Formalization/Riemann/Recovered/Archive; archive files are not compiled modules. UniversalCertificateEndpoint.lean imports ATK.Reformulacoes. Railway branch research/shanti-railway-20261208 commit bfba06a408ba3b2acad4237c2643d2e0333f6b40 schedules its kernel audit. This audit is conditional transport, not a proof of U. Cross-namespace bridges require matching definitions before integration.
+
+## References
+L. Báez-Duarte, A strengthening of the Nyman–Beurling criterion for the Riemann hypothesis (2003).
+J.-F. Burnol, A lower bound in an approximation problem involving the zeros of the Riemann zeta function (2002).
+Historical source: atk-riemann-public@fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db, branches/m-core-riemann/atk_rh-material-recovery-20261007.
+Status: research manuscript; unconditional producer OPEN; independent FINAL_ROOT 0/1.
+
+## MCNF–CEZ and Jensen–Toeplitz extensions
+
+The external-zero family ZE is empty iff RH. Strict transverse contraction and well-founded descent are alternative sufficient conditions, not established producers. A hypothetical quartet ±a±ib gives the quadratic in w=z² with discriminant −16a²b². The historical ATK.ClosedMath.Jensen.rh_iff_Theta identifies RH with all zeros of Theta being negative real. For ordinary Taylor coefficients a_n, the Pólya-frequency criterion (Edrei) gives a sufficient condition: every finite minor of (a_{j-i}) is nonnegative, with a_k=0 for k<0. Entirety removes poles from the Edrei representation. The factorial-normalized coefficients gamma_n=n!a_n instead enter Jensen polynomials. The historical theorem tp_a_nao_passa_gamma exhibits (1+X)^3: the order-three minor is 10 for a and −3 for gamma. Thus total positivity cannot be transported through factorial normalization. The universal Toeplitz minor inequality for the actual Theta remains open; finite minors or moment log-convexity do not suffice. No independent RH claim.
+
+## Recovered moment and Hankel research (SU141–SU165)
+Historical source: M-Core 43000a9c32f26d8c22da1accce20c53384cecb67, XiMomentos, TuranDispersao, ProdutoresTN, TruncamentoToeplitz, JensenPolya; exact source snapshots in Formalization/Riemann/Recovered/Archive. Numerical programs jensen.py and grupo3.py and dependencies edrei.py, dbn.py are archived under Numerics/Historical. The programs test finite orders, not certified universal inequalities. SU154 gives D2=M1² M2/(1440 M0³) [15+R(3S−10)] with R=M0 M2/M1², S=M1 M3/M2². SU165 proves the sufficient threshold 7R<15 using S≥1 and R≥0. Lean source CoupledMoment.lean formalizes the algebraic implication, pending compilation. The actual kernel threshold and universal Hankel positivity remain to be certified. Historical literature binding for strict Turan: Csordas and Varga, Constructive Approximation 4 (1988), 175–198. No independent RH proof claimed.
+
+
+
+---
+
+## Source chapter: Papers/01-IntervalMoments.md
+
+# Interval Certification of Riemann Xi Moments and Finite Hankel Margins
+
+Tiago Fagliari — Shanti Draconis / M-Core
+
+## Research manuscript
+
+Define M_n=integral_0^infty t^(2n) Phi(t) dt with Phi(t)=sum_{k>=1} pi k²(2 pi k² exp(4t)-3) exp(5t-pi k² exp(4t)). Each summand is positive. Historical jensen.py and grupo3.py provide finite numerical experiments, not interval certificates.
+
+For t>=0, the kth summand is bounded above by 2 pi² k^4 exp(9t-pi k² exp(4t)). For k>K, k²>=k and exp(4t)>=1, so on [0,T] the omitted integral is at most 2 pi² exp(9T) T^(2n+1)/(2n+1) sum_{k>K} k^4 exp(-pi k). The geometric-polynomial series is explicitly summable. For t>=T, exp(4t)>=exp(4T)(1+4(t-T)); hence the kth term is bounded by 2 pi² k^4 exp(9T-pi k² exp(4T)) exp(-(4pi k² exp(4T)-9)(t-T)). Integrate the polynomial (T+u)^(2n) against this exponential by the binomial theorem. These bounds yield a rigorous quadrature protocol using interval rectangles on the compact region. If L_n<=M_n<=U_n and 7 U_0 U_2<15 L_1², SU165 gives D2>0. No actual interval execution is claimed here.
+
+Reference: Csordas and Varga, Constructive Approximation 4 (1988), 175–198, doi:10.1007/BF02075457. Historical sources: XiMomentos.lean, Numerics/Historical/jensen.py, SU161–SU165. Status: analytic error bounds derived; numerical certificate pending.
+
+## SU166 executed interval experiment
+Using mpmath.iv at 35 decimal digits, 65536 interval rectangles on [0,2], k=1..4, with positive omitted tails: M0 in [0.06211199,0.06216821], M1 in [0.00071731,0.00071843], M2 in [0.0000231255,0.0000231690], M3 in [0.00000116923,0.00000117177]. Direct interval evaluation with unrounded endpoints gives 15+R(3S-10) in [0.12792449814259,0.31296511359793], hence positive. For omitted k>=5 use k²>=5k and ratio <=(6/5)^4 exp(-5pi). For t>=2 split exp(-pi k² exp(8)) into two halves, bound one by exp(-pi exp(8)/2), the other by 2^(-k), sum k^4/2^k=150, and use decay rate >=1. Integrate polynomial (2+u)^(2n) exp(-u) exactly. Finite numerical interval result, not Lean checked; independent reproduction recommended. The simpler SU165 threshold is not needed. Universal Hankel positivity remains open.
+
+
+
+---
+
+## Source chapter: Papers/02-LogarithmicHankel.md
+
+# Logarithmic Hankel Positivity and the Riemann Hypothesis
+
+Tiago Fagliari — Shanti Draconis / M-Core
+
+## Research manuscript
+
+Let F(w)=xi(1/2+sqrt(w)) and define m_n by F'/F=sum_{n>=0}(-1)^n m_n w^n near zero. Under RH the genus-zero product gives m_n=sum_j h_j/r_j^(n+1), with distinct r_j>0 and multiplicities h_j. Thus m_n are moments of the finite positive measure sum_j (h_j/r_j) delta_(1/r_j). Infinite support makes both Hankel quadratic forms strictly positive for every nonzero polynomial.
+
+Conversely if both Hankel families are positive semidefinite, the Stieltjes moment theorem supplies a positive measure on [0,infty). Analyticity near zero bounds m_n by C A^n, forcing support in [0,A] (any positive mass beyond A contradicts the bound). Its transform integral (1+wx)^(-1) dmu(x) agrees locally with F'/F and extends analytically off the negative real axis. By meromorphic uniqueness F'/F has no poles there, so F has no zeros there. Hence RH. This is an equivalence, not unconditional positivity. Original integral Hankel positivity is distinct; SU153 gives m=(1,1,2,5,51/4) with adjacent 2x2 determinants positive but 3x3 determinant -1/4. Historical SU145, SU155. Status: mathematical criterion; universal premise open.
+
+
+
+---
+
+## Source chapter: Papers/03-IndependentProducer.md
+
+# Independent Producers for the Riemann Hypothesis: Hankel and Gram Routes
+
+Tiago Fagliari — Shanti Draconis / M-Core
+
+## Research manuscript
+
+Define H as universal positivity of both logarithmic Hankel families from Paper II. Define P as for every j natural there exist N and real coefficients c with residualSq N c <= 2^(-j), using the existing ATK.Conditional.Riemann definition. SU155 and ATK.Reformulacoes.rh_iff_certificados imply H iff RH iff P. The proof transports an inhabitant of H into P; it does not construct H. An alternative sufficient condition is a uniform logarithmic majorant D_N<=K/log(N+2), K>=0, whose limit is zero. Historical ConcreteGramLogRate, ExplicitGramRate, ConcreteLogMajorantProducer and UnconditionalProof contain conditional transports. Neither finite Hankel certificates nor finite Gram approximants imply the universal premise. Status: independent producer not established.
+
+
+
+---
+
+## Source chapter: Papers/04-FinalRoot.md
+
+# FINAL_ROOT: A Dependency-Explicit Terminal for the Riemann Hypothesis
+
+Tiago Fagliari — Shanti Draconis / M-Core
+
+## Research manuscript
+
+The target is the standard Mathlib RiemannHypothesis. Paper I supplies a finite certificate protocol, Paper II an equivalent universal Hankel condition, Paper III a transport to the common coefficient producer. The terminal theorem is Producer -> RiemannHypothesis, already represented in UnconditionalProof.lean. To obtain an unconditional theorem one must supply a proof of Producer without RH or an equivalent unproved premise. The historical GlobalFinalRootAudit records conditional status. The terminal counter is 0/1, not 1/1. Acceptance requires compilation and inspection of transitive axioms of the unconditional theorem, not just of the conditional implication. No new build is claimed.
+
+
+
+---
+
+## Source chapter: Recovered/SU141-SU145-moment-transfer-audit.md
+
+# SU141–SU145: exact moment-transfer audit for Riemann xi
+
+Status: research note; RH OPEN. No Lean build or universal positivity certificate is claimed.
+
+Let F(z)=xi(1/2+sqrt(z)), an entire function by the functional equation, and let M_n be the even moments of the positive Riemann xi kernel in the cosh representation. Set a_n=M_n/(2n)! and F'/F=sum_{n>=0}(-1)^n m_n z^n locally.
+
+## SU141 — exact low-order identities
+m_0=M_1/(2M_0).
+m_1=(3M_1^2-M_0 M_2)/(12M_0^2).
+m_2=(30M_1^3-15M_0 M_1 M_2+M_0^2 M_3)/(240M_0^3).
+D_2=m_0 m_2-m_1^2=(15M_1^2 M_2+3M_0 M_1 M_3-10M_0 M_2^2)/(1440M_0^3).
+These follow by formal coefficient comparison and exact rational algebra.
+
+## SU142 — obstruction to generic moment transfer
+Take the positive probability measure on the squared integration variable with masses 99/100 at 1 and 1/100 at 100. Then M_0=1, M_1=199/100, M_2=10099/100.
+Hence m_1=(3*199^2-10099*100)/(12*10000)=-891097/120000.
+Thus positivity of the original moment matrices does not imply positivity of the logarithmic moment matrices. This example is not the Riemann kernel. By continuity the obstruction also holds for sufficiently narrow smooth positive approximations of the atoms.
+
+## SU143 — exact variance threshold
+Normalize the original positive measure to probability and write X=t^2, mu=E[X]. Then m_1=(2 mu^2-Var(X))/12. Thus m_1 is nonnegative iff Var(X)<=2 mu^2.
+
+## SU144 — sufficient second determinant bound
+Cauchy–Schwarz gives M_1 M_3>=M_2^2. Consequently
+D_2 >= M_2(15 M_1^2-7 M_0 M_2)/(1440 M_0^3).
+In particular M_0 M_2/M_1^2<=15/7 suffices for both m_1>=0 and D_2>=0. This is a sufficient low-order bound, not a universal Hankel certificate.
+
+## SU145 — terminal gate
+If all Hankel matrices (m_{i+j}) and shifted Hankel matrices (m_{i+j+1}) are positive semidefinite, the Stieltjes moment theorem supplies a positive measure. Analyticity of F'/F near the origin bounds moment growth exponentially, forcing compact support. The local generating function then equals the Stieltjes transform integral of 1/(1+xz), which extends holomorphically away from the negative real axis. Every zero of F produces a pole of F'/F, so all zeros of F are negative real, implying RH. The positive measure gives a bounded self-adjoint multiplication operator. Atom weights encode pole residues after the reciprocal-variable transformation; spectral multiplicity is not automatically the same as zero multiplicity.
+
+OPEN: prove universal Hankel positivity specifically for the xi kernel. Neither positivity of the original moments nor the finite low-order bounds discharge this gate.
+
+Structural convention: zero in coefficient identities means exact algebraic cancellation, never truncation; formal tails are retained coefficientwise. Formal series do not establish new zeros of the classical zeta function.
+
+
+
+---
+
+## Source chapter: Recovered/SU151-SU155-hankel-condensation.md
+
+# SU151–SU155 — Hankel condensation and exact positivity gate
+
+Status: RH OPEN. Continuation of SU141–SU145. No numerical quadrature or Lean certification is claimed.
+
+SU151. Let D_n^(k)=det(m_(i+j+k)) for 0<=i,j<n, with D_0^(k)=1. Desnanot–Jacobi gives D_(n+1)^(k) D_(n-1)^(k+2)=D_n^(k) D_n^(k+2)-(D_n^(k+1))^2. This is a polynomial identity, including singular cases.
+
+SU152. Whenever D_(n-1)^(k+2), D_n^(k), D_n^(k+2) are strictly positive, define q=(D_n^(k+1))^2/[D_n^(k) D_n^(k+2)]. Then D_(n+1)^(k)=D_n^(k) D_n^(k+2)(1-q)/D_(n-1)^(k+2). Strict positivity is equivalent to q<1. Condensation alone does not establish this inequality.
+
+SU153. Finite positivity does not propagate automatically. Take m_0=1,m_1=1,m_2=2,m_3=5,m_4=13. Then D_2^(0)=1, D_2^(1)=1, D_2^(2)=1, D_3^(0)=0. Replacing m_4 by 25/2 gives D_2^(2)=0 and D_3^(0)=-1/2; replacing it by 51/4 gives D_2^(2)=1/2 and D_3^(0)=-1/4. Thus even strict positivity of all three adjacent size-two determinants does not imply positivity at size three. These are abstract sequences, not xi coefficients.
+
+SU154. Exact second determinant criterion from SU141: R=M_0 M_2/M_1^2, S=M_1 M_3/M_2^2. D_2=M_1^2 M_2[15+R(3S-10)]/(1440 M_0^3). Hence D_2>0 iff S>10/3-5/R. No discarded Cauchy–Schwarz remainder. Previous numerical estimates are not used as certified bounds.
+
+SU155. Strict Hankel positivity is equivalent to RH for the xi logarithmic moments. Sufficiency is SU145. For necessity assume RH, and use the genus-zero canonical product for F(z)=xi(1/2+sqrt(z)), of order 1/2. Writing its distinct negative zeros as -r_j, r_j>0, with multiplicities h_j, gives m_n=sum_j h_j/r_j^(n+1). The positive measure sum_j (h_j/r_j) delta_(1/r_j) has infinitely many distinct positive support points, since xi has infinitely many zeros and finite multiplicities. For every nonzero real polynomial p, both integrals of p(x)^2 and x p(x)^2 are strictly positive. Hence both Hankel families are positive definite. This proves equivalence, not RH.
+
+OPEN: prove q<1 or an independent universal positivity criterion for the actual xi moments. No finite determinant test suffices by itself. All displayed zero values are exact algebraic cancellations, not truncations.
+
+
+
+---
+
+## Source chapter: Recovered/SU161-SU164-mcore-turan-bridge.md
+
+# SU161–SU164 — M-Core moment bridge
+Status: RH OPEN; no Lean build claimed.
+
+Source audit: M-Core commit 720852d9375b74fa6717be2be66492a16c11324d, atk-kernel/ATK/XiMomentos.lean (mom, aXi_pos, hankel, mom_logconvexo), JensenTuran.lean (turan_iff_momentos), ProdutoresTN.lean (hankel_nao_toeplitz). The original integral moments are M_n, not the logarithmic moments m_n of SU125.
+
+SU161. Import the mathematical content of mom_logconvexo: M_(n+1)^2 <= M_n M_(n+2). The positive integral kernel gives M_n>0.
+
+SU162. Bind the missing external analytic premise to Csordas and Varga, Moment Inequalities and the Riemann Hypothesis, Constructive Approximation 4 (1988), 175–198, https://www.math.kent.edu/~varga/pub/paper_161.pdf . Their strict Turan inequality yields R_n=M_n M_(n+2)/M_(n+1)^2 < (2n+3)/(2n+1), invariant under positive scaling and rescaling of the integration variable. This is an analytic literature binding, not an imported Lean proof.
+
+SU163. Combining R_0<3 with SU143 proves m_1>0 unconditionally for the actual xi kernel. Also m_0>0. Exact lower margin m_1=M_1^2(3-R_0)/(12 M_0^2). No numerical approximation needed.
+
+SU164. D_2>0 requires 15+R_0(3 R_1-10)>0. The bounds 1<=R_0<3 and 1<=R_1<5/3 alone do not imply this: R_0=5/2, R_1=6/5 satisfy both bounds but give margin -1. Thus the next gate needs a coupled lower bound, not merely the existing Turan sandwich. Universal logarithmic Hankel positivity remains open; original Hankel positivity and Toeplitz PF2 are distinct. No claim of RH closure. All cancellation values are exact.
+
+
+
+---
+
+## Source chapter: SU165-CoupledMomentReduction.md
+
+# SU165 — coupled moment reduction
+
+New deduction from recovered SU154/SU164. For positive integral moments let R=M0 M2/M1² and S=M1 M3/M2². Cauchy–Schwarz gives S≥1. Therefore 15+R(3S−10)≥15−7R. In particular R<15/7 suffices for D2>0, using the exact positive prefactor M1² M2/(1440 M0³) from SU154. Equivalently Var(t²)/E(t²)²<8/7 under the normalized original kernel suffices. At R=15/7, strict S>1 also suffices (strict Cauchy–Schwarz for the positive continuous kernel). This is a sufficient finite-order threshold, not an established estimate for the actual kernel in this note. The threshold does not imply higher Hankel positivity. No Lean compilation or RH claim.
+
+
+
+---
+
+## Source chapter: QuartetDiscriminant.md
+
+# Quartet discriminant and transverse obstruction
+
+Let F(z)=xi(1/2+z). For an off-axis nonreal zero a+ib with ab != 0, evenness and conjugation give the quartet ±a±ib. Its monic factor P(z)=z^4+2(b²−a²)z²+(a²+b²)² divides F in the ring of entire functions (removable singularities). Writing w=z² gives Q(w)=w²+2(b²−a²)w+(a²+b²)², whose discriminant is −16a²b²<0. Hence the quartet cannot occur if every such real quadratic factor of the centered even xi function has nonnegative discriminant. Conversely RH implies every monic real quadratic divisor of G(w), F(z)=G(z²), has real nonpositive roots, hence nonnegative discriminant. The converse criterion also requires exclusion of positive real roots, already provided by absence of real nontrivial zeta zeros. This is an exact algebraic obstruction, not a proof of discriminant positivity. Symmetry and positive coefficients alone do not imply positivity of the discriminant: a=1/4,b=1 is a counterexample. No new kernel audit; FINAL_ROOT 0/1.
+
+
+
+---
+
+## Source chapter: MinimalExternalZero.md
+
+# Minimal external zero: MCNF descent frontier
+
+Assume the classical RH fails and let E be the nontrivial off-critical zeros. Choose any s0 in E. The nontrivial zeros with |Im s| <= |Im s0| form a finite set: they lie in a compact rectangle, and the completed xi function is entire and not identically zero. The intersection with E is nonempty and finite, so |Im s| attains its minimum on E. Functional equation and conjugation preserve absolute height, so their orbit cannot provide strict descent. A sufficient new analytic lemma is: for every s in E there exists t in E with |Im t| < |Im s|. This contradicts the attained minimum and implies RH. Unlike descent on floor(|Im s|), it allows decreases within the same integer band. The lemma is equivalent to RH by vacuity in the reverse direction and remains unproved. No new Lean audit. Historical dependencies: ATK.CEZ.externos_em_pares, ATK.FechamentoO1 finite-zero lemmas, ATK.Projetores.descida. Independent terminal 0/1.
+
+
+
+---
+
+## Source chapter: FirstBlockObstruction.md
+
+# MC-RH-023 — First-block obstruction
+Status: proof in text, not Lean-certified. Uses classical existence of a critical-line zeta zero (Hardy's theorem), not RH.
+
+Let I_N={N+1,...,2N+1}, a_N=mean_{m in I_N} M(m), V_N=Σ_{m in I_N}(M(m)-a_N)^2. Claim: V_N is not o(N²).
+
+Suppose otherwise. For K=floor(3N/2), both overlaps I_N∩I_K and I_K∩I_{2N} have cardinality comparable to N. For any overlapping blocks I,J with means a,b, averaging the constant a-b over the overlap and using Cauchy-Schwarz yields |a-b|≤sqrt(V_I/|I∩J|)+sqrt(V_J/|I∩J|). Thus a_{2N}-a_N=o(sqrt N). Along N=2^j, telescoping and summing a geometric series gives a_{2^j}=o(2^{j/2}): split the increments at a fixed index after which each is bounded by epsilon times 2^{j/2}, then let epsilon→0.
+
+Consequently Σ_{m=N+1}^{2N} M(m)^2≤V_N+(N+1)a_N²=o(N²) along dyadic N. Equivalently the integral of M(x)^2 over [N+1,2N+1] is o(N²).
+
+For s=σ+it, F(s)=∫_1^∞ M(x)x^{-s-1}dx converges locally uniformly for σ>1/2 by dyadic Cauchy-Schwarz. For σ>1, partial summation gives F(s)=1/(sζ(s)). The identity theorem gives sζ(s)F(s)=1 throughout σ>1/2 except s=1. In particular there are no zeros in that open half-plane under the supposition.
+
+Fix a critical-line zero s0=1/2+it0. For 0<δ≤1, the absolute integral on the jth dyadic block is bounded by ε_j 2^{-jδ}, with ε_j→0, by the same Cauchy-Schwarz bound uniformly in δ. Hence δ|F(s0+δ)|→0: split off finitely many blocks and bound the remainder by sup_{j≥J} ε_j δ/(1−2^{-δ}), then let J→∞. But the reciprocal 1/(sζ(s)) has a pole at s0 of integer order at least one, so δ|F(s0+δ)| cannot tend to zero. Contradiction.
+
+For any real constant C_N, Σ_{I_N}|M(m)+C_N|²≥V_N. Since weights 1/[m(m+1)] are bounded below by 1/[(2N+1)(2N+2)] on I_N, the first-block energy cannot tend to zero for any such constant correction. In particular the MC-RH-019 raw Mobius prefix with one compensating coefficient fails the MC-RH-020 convergence target. This is an obstruction to that candidate, not to RH or optimal Gram approximation. Distributed corrections or a different coefficient family are required. No novelty claim.
+
+
+
+---
+
+## Source chapter: PeriodicResidualCapture.md
+
+# Periodic residual capture (MC-RH-031)
+For the restricted arithmetic model let w_m=1/[m(m+1)], phi_k(m)=(m mod k)/k, r_N=1-P_N 1, D_N=||r_N||². Fix N≥2. The residual is periodic with period L=lcm(2,...,N). Write B=||r_N||∞ and a=L⁻¹ sum_{m=1}^L r_N(m).
+For k≥2 define z_k=<r_N,phi_k>. Splitting at k gives exactly
+k z_k = sum_{m=1}^{k-1} r_N(m)/(m+1) + k sum_{m≥k} r_N(m) phi_k(m) w_m.
+The second term has absolute value ≤B by telescoping weights.
+Put u_m=r_N(m)-a and U_t=sum_{m≤t}u_m. Periodicity gives |U_t|≤2BL, and also |U_t|≤2Bt. Abel summation yields
+sum_{m=1}^{k-1} u_m/(m+1) = U_{k-1}/k + sum_{m=1}^{k-2} U_m/[(m+1)(m+2)].
+Splitting at L and using the two bounds gives absolute value ≤ 2B(2+log L) (a conservative bound). Since sum_{m=1}^{k-1}1/(m+1)=H_k-1 and |H_k-1-log k|≤1,
+|k z_k-a log k|≤2B(3+log L).
+Thus for fixed N, k z_k/log k→a unconditionally. If a≠0 and log k≥4B(3+log L)/|a| then |z_k|≥|a| log k/(2k).
+For K beyond this threshold, sum_{k=K+1}^{2K}|z_k|²≥a² log² K/(16K). Projection of the residual onto the enlarged span gives a corresponding positive finite gain by the Gram trace bound ≤2 log 2 for the restricted generators in this block.
+This does not prove RH: a may vanish, B and L depend on N, and the threshold need not be comparable to N. Even a nonzero fixed-N mean and a positive finite gain do not imply divergent relative gains. No uniform lower bound a²/D_N or control of the growing threshold has been established. The result is a fixed-residual asymptotic, not a uniform producer. Independent FINAL_ROOT remains 0/1. No Lean compilation performed.
+
+
+
+---
+
+## Source chapter: HistoricalProducerDAG.md
+
+# Historical producer DAG
+Recovered sources in Formalization/Riemann/Recovered/Archive.
+## Classical lane
+ExplicitGramRate / BCFExplicitLogBounds / ExplicitCoefficientProducer -> MaterialRecovery -> DN decay -> ATK.Reformulacoes -> IndependentTerminal.
+## Arithmetic lane
+ATKIBagchi.residualSq_coefBD -> DN_succ_le -> rh_of_texto_eps. Input: arbitrary precision arithmetic approximation.
+## Weighted lane
+BDTaxaPiso -> BDSemPotencia -> BDTaxaTeta.rh_iff_comTaxa_perto. Input: for every epsilon>0 a sigma in (1/2,min(1,1/2+epsilon)) with ComTaxa sigma.
+BDPisoExato.rh_iff_taxa_um gives alternative input TaxaDN (3/4) (1/2). TaxaDN uses all strictly smaller exponents, not necessarily endpoint big-O.
+BDMonoide generalizes the spectral obstruction to L-function classes; RetaBoa and rate hypotheses are not supplied by the composition.
+## Compact lane
+Regions.rh_iff_certificado: positive lower bounds on every compact K_n. Finite meshes alone do not give universal existence.
+## External lane
+FinalExternalCertificate.FINAL_EXTERNAL_ROOT takes VanishingProducer and EndpointBridge; historical state CLOSED_CONDITIONAL, materialProducerGaps=1, rhClaims=0. Not an independent classical proof.
+## Provenance
+M-Core@43000a9c32f26d8c22da1accce20c53384cecb67: BDSemPotencia, BDMonoide, BDTaxaTeta.
+M-Core@b6d3c2a1826ff234a41a7fa31dd522a0116485f1: BDPisoExato.
+M-Core@aa0bc8d249305620fc37498f6c6efe5974ea159a: ATKIBagchi.
+mvei-formal-public@4776e29fe3db431657195f2d376145e1b23859ca: FinalExternalCertificate.
+## Status
+All lanes are alternative sufficient inputs, not independent partial proofs whose conjunction supplies a missing input. No unconditional producer found. Archive sources not newly compiled. Search of indexed code and selected historical commits is not exhaustive across all branches. Independent FINAL_ROOT 0/1.
+
+
+## Final audit
+Universal logarithmic Hankel positivity and independent coefficient producer remain open. No new Lean compilation is claimed. The collected source chapters preserve their original status and may contain overlapping notation. The sufficient SU165 threshold must be tested, not assumed. The terminal theorem remains conditional.
