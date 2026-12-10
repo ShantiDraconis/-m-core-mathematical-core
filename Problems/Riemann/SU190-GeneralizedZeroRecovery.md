@@ -1,0 +1,6 @@
+# SU190 — Generalized zero recovery
+Integrates SU189 with historical ATK/MCNFFalta.lean and ATK/MCNFParameterRecovery.lean (M-Core@43000a9c32f26d8c22da1accce20c53384cecb67).
+For analytic germs f,g at c, not identically zero, write f=(z-c)^m u, g=(z-c)^n v with u(c)v(c) != 0. Their quotient has order m-n: removable zero if m>n, nonzero limit u(c)/v(c) if m=n, pole if m<n. Identically zero denominator requires separate treatment. This resolves analytic 0/0 locally, not arbitrary limits.
+For w=(s-1/2)^2, w-w0=(s-s0)(s+s0-1). At s0 != 1/2 the second factor is nonzero, so multiplicity of xi at s0 equals multiplicity of F at w0. At s0=1/2 the order doubles under pullback. No external zero can be discarded by changing its class.
+NULL, None, Undefined, NaN and proof holes are distinct tagged families, not classical real or complex numbers. Refinement of admissible sets may produce a unique witness only when existence and uniqueness are proved. Empty admissible sets do not provide witnesses. Asymptotic zero, interval containing zero, and exact zero are distinct. Other indeterminate forms require path/domain and rate information; no universal assigned value.
+Open: unconditional exclusion of external xi zeros, global spectral sign, formalization and kernel audit of this chapter.
