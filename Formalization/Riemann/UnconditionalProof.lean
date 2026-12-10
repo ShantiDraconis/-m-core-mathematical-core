@@ -94,6 +94,24 @@ theorem externalCycle_iff_rh : ExternalCycle ↔ _root_.RiemannHypothesis := by
     rw [he] at hs
     exact False.elim hs
 
+/-- A natural-valued descent on genuine external zeros suffices. -/
+def ExternalDescent : Prop :=
+  ∃ h : ATK.CEZ.ZE → ℕ, ∀ x, ∃ y, h y < h x
+
+theorem rh_of_externalDescent (h : ExternalDescent) : _root_.RiemannHypothesis := by
+  obtain ⟨rank, step⟩ := h
+  have hempty := ATK.Projetores.descida rank step
+  apply ATK.CEZ.rh_iff_externa_vazia.mpr
+  rw [Set.eq_empty_iff_forall_notMem]
+  intro s hs
+  exact hempty.false ⟨s, hs⟩
+
+theorem producer_of_mcnf_routes (h : ExternalCycle ∨ ExternalDescent) : Producer := by
+  apply producer_iff_rh.mpr
+  rcases h with hc | hd
+  · exact rh_of_externalCycle hc
+  · exact rh_of_externalDescent hd
+
 end MCore.RH.UnconditionalProof
 
 #print axioms MCore.RH.UnconditionalProof.producer_iff_rh
@@ -105,3 +123,6 @@ end MCore.RH.UnconditionalProof
 #print axioms MCore.RH.UnconditionalProof.eliminate_family
 
 #print axioms MCore.RH.UnconditionalProof.externalCycle_iff_rh
+
+#print axioms MCore.RH.UnconditionalProof.rh_of_externalDescent
+#print axioms MCore.RH.UnconditionalProof.producer_of_mcnf_routes
