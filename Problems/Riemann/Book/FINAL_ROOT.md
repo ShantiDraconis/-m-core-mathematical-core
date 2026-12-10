@@ -451,3 +451,7 @@ No independent sign estimate established. No Lean compilation. FINAL_ROOT 0/1.
 
 # SU187 — Unconditional regional spectral sign
 For conjugate zeros a±ib, put d=u-a. Their contribution to -Im(F'/F) is 2v(d²+v²-b²)/[(d²+(v-b)²)(d²+(v+b)²)]. For v>0 it is negative only inside the disk centered at a of radius |b|, excluding poles. With a=δ²-γ²,b=2δγ and |δ|<1/2, a+|b|=2δ²-(|γ|-|δ|)²<1/2. Hence for u>=1/2,v>0 every conjugate pair contributes strictly positively. Real zeros contribute v/|w-lambda|²>0. Absolute convergence follows from the genus-zero product; the region contains no poles by the same bound. Since xi has zeros, the sum is strictly positive, and E(w)>0 there. Global sign remains open. Lean source SU187 formalizes finite algebra only, not the analytic sum. Compilation status pending.
+
+
+## Editorial closure and certification ledger
+Mathematical validity, formal verification and institutional recognition are separate. See [logical audit](../../../Foundations/MillenniumLogicalAudit.md) and [Lean audit](../../../Formalization/Foundations/MillenniumLogicalAudit.lean). Regional sign proof: [SU187](../SU187-RegionalSpectralSign.md); [algebraic Lean source](../../../Formalization/Riemann/SU187.lean). Execution source: https://github.com/ShantiDraconis/M-Core/commit/f1af30bb94ec3091ca24c0b92132e240891867b7 . Railway source connected; compilation results pending. Editorial edition closed with explicit open global sign obligation; independent RH certificate 0/1. No institutional recognition required for mathematical derivability.
