@@ -459,3 +459,8 @@ Mathematical validity, formal verification and institutional recognition are sep
 
 # SU188 — Height-dependent regional extension
 Assume an independently established zero-free height bound |gamma|>=T>=1/2 for every nontrivial zero. With |delta|<=1/2, a+|b|=2delta²-(|gamma|-|delta|)² <= 1/2-(T-1/2)². The SU187 pair formula therefore gives E(w)>0 for Im w>0 and Re w>=1/2-(T-1/2)². This is a conditional quantitative extension on the height bound, not RH. No specific numerical T certified here. Railway deployment 07a7e743-61dc-4b8f-9717-0fc707631fd8 reports SUCCESS and Lean 4.34.1 startup, but no theorem audit marker observed in the retrieved logs.
+
+# SU189 — Recovered disk transport and global sign dependencies
+Historical source M-Core@43000a9c32f26d8c22da1accce20c53384cecb67: ATK/DeltaCertificado.lean, ATK/RHTerminal.lean, ATK/ZeroClasses/LagariasHadamard.lean (under atk-kernel). The last source explicitly takes hRH in Lg_sob_RH and Lg_pos; positividade_iff_RH is an equivalence, not an inhabitant of either side.
+Disk transport: for |s-c|<=r, |(s-1/2)^2-(c-1/2)^2|<=r(2|c-1/2|+r), by factoring the difference and the triangle inequality. A zero-free disk in s gives zero exclusion on its exact image under the square map for F, since F((s-1/2)^2)=xi(s). The enclosing disk is not necessarily zero-free. DeltaCertificado concerns K5 only, not all external disks.
+Global sign remains open in recovered sources. Railway deployment 07a7e743 logs show 8908/8908 cache downloads, last reported decompression 342, no theorem markers verified. Do not restart or duplicate this deployment solely for recovery.
