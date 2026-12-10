@@ -1,0 +1,8 @@
+# SU170 — Compact approximate measure producer
+Tiago Fagliari — Shanti Draconis
+
+Let A>0 and m_n be the logarithmic moments of F(w)=xi(1/2+sqrt(w)). Suppose for every N>=1 a finite positive measure nu_N on [0,A] satisfies |int x^j dnu_N-m_j|<=1/N for 0<=j<=N. Their masses are bounded by m_0+1. Weak compactness of bounded positive measures on a compact metric space gives a weakly convergent subsequence. For each fixed j, x^j is continuous and bounded, hence its integral converges to m_j. The limiting measure represents every moment. The Stieltjes transform argument of SU155 then implies RH, without requiring infinite support as an extra hypothesis. Under RH the canonical product supplies a compactly supported positive measure, and finite atomic approximations exist by partitioning its support, so this criterion is equivalent to RH.
+
+A finite-dimensional exact alternative is the Hausdorff criterion: set b_j=m_j/A^j. Existence of a positive measure on [0,1] is equivalent to (-1)^k Delta^k b_j>=0 for all j,k>=0. In particular define w_(N,l)=binom(N,l) sum_(i=0)^(N-l) (-1)^i binom(N-l,i)b_(l+i). If all weights are nonnegative, their sum is b_0, and the atomic measure at A*l/N with these weights has jth moment converging to m_j. Proof: the falling factorial moment identity sum_l (l)_j w_(N,l)=(N)_j b_j follows from the binomial theorem; ordinary powers are linear combinations of falling factorials. This is an explicit candidate producer, not a proof of nonnegativity for xi. Universal Hausdorff inequalities remain open.
+
+Status: proof in text, not Lean compiled. No independent terminal closure.
