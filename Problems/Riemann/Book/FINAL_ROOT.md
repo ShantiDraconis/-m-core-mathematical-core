@@ -437,3 +437,13 @@ SU176. Under the universal inequalities, the positive spectral measure has infin
 SU177. SU155 yields RH from this positivity. SU178. ATK.Reformulacoes.rh_iff_certificados transports RH into the universal coefficient Producer. SU179. ATK terminal_of_producer transports that producer to standard Mathlib RiemannHypothesis. SU180. Audit the unconditional theorem only after an independent proof of h_jk>=0 or another independent producer is supplied. No new Lean compilation performed.
 
 The chain is complete as a conditional argument. The sole substantive premise in this route is universal nonnegativity of the spectral sums SU174. FINAL_ROOT remains 0/1. No finite tests or formal transports establish that premise.
+
+
+---
+# SU186 — Integrated FINAL_ROOT attack: exact kernel sign identity
+Let F(w)=xi(1/2+sqrt(w))=integral Phi(t) cosh(t sqrt(w)) dt with the correctly scaled positive xi kernel (normalization immaterial). Write K(w,t)=cosh(t sqrt(w)), L=partial_w K, with removable value L(0,t)=t^2/2. Superexponential decay permits differentiation and Fubini on compact sets.
+For w=u+iv define E(w)=-Im(F'(w) conjugate(F(w))). Then
+E(w)= -1/2 integral integral Phi(t)Phi(s) Im(L(w,t) conjugate(K(w,s))+L(w,s) conjugate(K(w,t))) dt ds.
+This is an unconditional exact identity. If E(w)>=0 for every v>0, SU185 excludes all nonreal zeros, hence RH. Conversely RH implies E(w)>=0 by the canonical product away from zeros and continuity at zeros.
+A pointwise positivity argument for the symmetrized integrand cannot work universally: on the diagonal t=s>0, w=-a^2+i v, the individual cosh kernel has only negative real zeros and its logarithmic derivative has the desired sign, but this diagonal fact does not establish cross-term positivity. In fact take w=-a^2 and expand in v: the coefficient of E for a two-atom kernel is F'(w)^2-F(w)F''(w). Positive atomic kernels need not have only negative real zeros: cosh(sqrt(w))+2 cosh(2 sqrt(w)) has cosh(sqrt(w)) roots of 4 y^2+y-2=0, both in [-1,1], but 3 cosh(sqrt(w))+cosh(2 sqrt(w)) has roots of 2 y^2+3y-1=0, one less than -1. Thus its F has nonreal zeros, disproving universal positivity for positive kernels. The xi-specific arithmetic structure is essential.
+No independent sign estimate established. No Lean compilation. FINAL_ROOT 0/1.
