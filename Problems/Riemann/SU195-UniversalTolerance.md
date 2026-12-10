@@ -1,0 +1,5 @@
+# SU195 — Universal tolerance reduction and obstruction
+For a genuine nontrivial zero rho, D=(Re rho-1/2)^2<1/4. Let U_n=1/[4(n+1)^4]. U_{n+1}/U_n=((n+1)/(n+2))^4. A sufficient arithmetic step is D<=U_n implies D<=U_{n+1} for the same genuine zero. Induction and U_n->0 yield RH. This step is not established.
+Exact geometric reformulation: for w=a+ib=(rho-1/2)^2, D<=e² iff a<=e² and b²<=4e²(e²-a), for e>0. Proof: sqrt(a²+b²)+a<=2e² iff sqrt(a²+b²)<=2e²-a; squaring under the nonnegative RHS gives the stated inequality. Thus the target is exclusion outside nested parabolic regions, whose intersection is the nonpositive real axis. This is equivalent to RH when applied to all genuine zeros.
+Unconditional relative bound: |b|/|w|=2|delta gamma|/(delta²+gamma²)<=1/|gamma| for gamma!=0, using |delta|<1/2. Angular concentration does not imply absolute horizontal concentration. Example delta=1/4, gamma=n gives relative bound tending to zero while D=1/16. These are hypothetical coordinates, not zeta zeros.
+No independent arithmetic contraction established. No new deployment or Lean certification in this step.
