@@ -507,3 +507,10 @@ No independent arithmetic contraction established. No new deployment or Lean cer
 
 # SU197 — Symmetric hyperdecimal families
 Model in a hyperreal field with positive infinitesimal eta=10^(-H), H an infinite hyperinteger. L=4/9+5 eta/9, M=1/2-4 eta. L<=M since eta<1/82. Reflection gives 1-M=1/2+4 eta and 1-L=5/9-5 eta/9. I=[L,M] union [1-M,1-L] is reflection invariant; equivalently 4 eta<=|x-1/2|<=1/18-5 eta/9. Its set of standard parts is [4/9,5/9], including 1/2. For any gamma the four formal coordinates x±i gamma and (1-x)±i gamma preserve quartet symmetry. This is a model of admissible coordinates, not a theorem that they are zeta zeros. The classical zero definition is unchanged. The interval excludes the exact center in the hyperreal model; it does not describe all classical zeros, since critical zeros exist. The standard-part interval is not a proved zero-free bound. No Lean compilation performed.
+
+
+# SU198 — Standard-part zero correspondence and local rigidity
+Let F be an entire nonzero function and *F its nonstandard extension. For finite hypercomplex z, continuity gives st(*F(z))=F(st(z)). Thus *F(z) infinitesimal iff F(st(z))=0. This includes xi. Conversely each standard zero lifts to itself.
+Local rigidity: if F(r)=0 with multiplicity m, F(r+h)=h^m g(r+h), g(r)!=0. By continuity there exist c,R>0 such that |g(r+h)|>=c for |h|<R. Transfer gives |*F(r+h)|>=c|h|^m for infinitesimal h. Hence an exact hypercomplex zero infinitely close to a standard zero must equal that zero. Nonzero infinitesimal shifts give infinitesimal residuals, not exact zeros.
+Consequently finite exact hypercomplex zeros of xi are precisely embedded classical zeros. Exclusion of macroscopic horizontal deviations for all finite approximate zeros is equivalent to classical RH: forward direction uses constant lifts, reverse uses standard-part correspondence. No exclusion of classical off-line zeros follows solely from the decimal family or continuity. Infinite-height hypercomplex points require separate analysis.
+Analytic proof recorded; no Lean compilation or unconditional RH certificate.
