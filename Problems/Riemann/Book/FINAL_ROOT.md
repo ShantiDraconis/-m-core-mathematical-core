@@ -464,3 +464,11 @@ Assume an independently established zero-free height bound |gamma|>=T>=1/2 for e
 Historical source M-Core@43000a9c32f26d8c22da1accce20c53384cecb67: ATK/DeltaCertificado.lean, ATK/RHTerminal.lean, ATK/ZeroClasses/LagariasHadamard.lean (under atk-kernel). The last source explicitly takes hRH in Lg_sob_RH and Lg_pos; positividade_iff_RH is an equivalence, not an inhabitant of either side.
 Disk transport: for |s-c|<=r, |(s-1/2)^2-(c-1/2)^2|<=r(2|c-1/2|+r), by factoring the difference and the triangle inequality. A zero-free disk in s gives zero exclusion on its exact image under the square map for F, since F((s-1/2)^2)=xi(s). The enclosing disk is not necessarily zero-free. DeltaCertificado concerns K5 only, not all external disks.
 Global sign remains open in recovered sources. Railway deployment 07a7e743 logs show 8908/8908 cache downloads, last reported decompression 342, no theorem markers verified. Do not restart or duplicate this deployment solely for recovery.
+
+
+# SU190 — Generalized zero recovery
+Integrates SU189 with historical ATK/MCNFFalta.lean and ATK/MCNFParameterRecovery.lean (M-Core@43000a9c32f26d8c22da1accce20c53384cecb67).
+For analytic germs f,g at c, not identically zero, write f=(z-c)^m u, g=(z-c)^n v with u(c)v(c) != 0. Their quotient has order m-n: removable zero if m>n, nonzero limit u(c)/v(c) if m=n, pole if m<n. Identically zero denominator requires separate treatment. This resolves analytic 0/0 locally, not arbitrary limits.
+For w=(s-1/2)^2, w-w0=(s-s0)(s+s0-1). At s0 != 1/2 the second factor is nonzero, so multiplicity of xi at s0 equals multiplicity of F at w0. At s0=1/2 the order doubles under pullback. No external zero can be discarded by changing its class.
+NULL, None, Undefined, NaN and proof holes are distinct tagged families, not classical real or complex numbers. Refinement of admissible sets may produce a unique witness only when existence and uniqueness are proved. Empty admissible sets do not provide witnesses. Asymptotic zero, interval containing zero, and exact zero are distinct. Other indeterminate forms require path/domain and rate information; no universal assigned value.
+Open: unconditional exclusion of external xi zeros, global spectral sign, formalization and kernel audit of this chapter.
