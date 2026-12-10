@@ -496,3 +496,10 @@ Research hypothesis (not established): for every nontrivial zero rho=1/2+delta+i
 Quartet coordinates give |delta|<=epsilon iff sqrt(a²+b²)+a<=2epsilon², where a=delta²-gamma², b=2delta gamma. For gamma nonzero, equivalently |b|<=2|gamma|epsilon. A relative angular deviation can tend to zero even with fixed nonzero delta, so angular concentration does not establish horizontal concentration.
 Physical tolerances, finite resolution, damping, orbital control and phase errors are comparative models, not evidence for the zeta hypothesis without an arithmetic spectral bridge. A possible model epsilon(T)=C/(1+T)^p with C,p>0 is a conjectural envelope only.
 Exact closure criterion: if for each fixed genuine zero and every n>=1 one proves |delta|<=1/n, then delta=0 by the Archimedean property. This quantifier order differs from a bound shrinking only as height tends to infinity. No Lean compilation or independent RH proof in this chapter.
+
+
+# SU195 — Universal tolerance reduction and obstruction
+For a genuine nontrivial zero rho, D=(Re rho-1/2)^2<1/4. Let U_n=1/[4(n+1)^4]. U_{n+1}/U_n=((n+1)/(n+2))^4. A sufficient arithmetic step is D<=U_n implies D<=U_{n+1} for the same genuine zero. Induction and U_n->0 yield RH. This step is not established.
+Exact geometric reformulation: for w=a+ib=(rho-1/2)^2, D<=e² iff a<=e² and b²<=4e²(e²-a), for e>0. Proof: sqrt(a²+b²)+a<=2e² iff sqrt(a²+b²)<=2e²-a; squaring under the nonnegative RHS gives the stated inequality. Thus the target is exclusion outside nested parabolic regions, whose intersection is the nonpositive real axis. This is equivalent to RH when applied to all genuine zeros.
+Unconditional relative bound: |b|/|w|=2|delta gamma|/(delta²+gamma²)<=1/|gamma| for gamma!=0, using |delta|<1/2. Angular concentration does not imply absolute horizontal concentration. Example delta=1/4, gamma=n gives relative bound tending to zero while D=1/16. These are hypothetical coordinates, not zeta zeros.
+No independent arithmetic contraction established. No new deployment or Lean certification in this step.
