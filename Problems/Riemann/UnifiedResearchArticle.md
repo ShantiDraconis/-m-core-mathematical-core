@@ -34,3 +34,7 @@ L. Báez-Duarte, A strengthening of the Nyman–Beurling criterion for the Riema
 J.-F. Burnol, A lower bound in an approximation problem involving the zeros of the Riemann zeta function (2002).
 Historical source: atk-riemann-public@fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db, branches/m-core-riemann/atk_rh-material-recovery-20261007.
 Status: research manuscript; unconditional producer OPEN; independent FINAL_ROOT 0/1.
+
+## MCNF–CEZ and Jensen–Toeplitz extensions
+
+The external-zero family ZE is empty iff RH. Strict transverse contraction and well-founded descent are alternative sufficient conditions, not established producers. A hypothetical quartet ±a±ib gives the quadratic in w=z² with discriminant −16a²b². The historical ATK.ClosedMath.Jensen.rh_iff_Theta identifies RH with all zeros of Theta being negative real. For ordinary Taylor coefficients a_n, the Pólya-frequency criterion (Edrei) gives a sufficient condition: every finite minor of (a_{j-i}) is nonnegative, with a_k=0 for k<0. Entirety removes poles from the Edrei representation. The factorial-normalized coefficients gamma_n=n!a_n instead enter Jensen polynomials. The historical theorem tp_a_nao_passa_gamma exhibits (1+X)^3: the order-three minor is 10 for a and −3 for gamma. Thus total positivity cannot be transported through factorial normalization. The universal Toeplitz minor inequality for the actual Theta remains open; finite minors or moment log-convexity do not suffice. No independent RH claim.
