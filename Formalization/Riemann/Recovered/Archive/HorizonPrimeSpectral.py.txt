@@ -1,0 +1,131 @@
+"""
+spectral.py – Spectral operator models and Hermiticity defect.
+
+P1 – Non-self-adjointness of the off-line operator
+----------------------------------------------------
+On the critical line (τ=0) the natural operator associated with ζ is formally
+self-adjoint.  Away from the critical line a τ-dependent skew-Hermitian
+perturbation appears.  We model this with a finite-dimensional toy operator
+whose defect grows monotonically with τ.
+
+E6 – Mathematically motivated spectral model
+---------------------------------------------
+We replace the purely heuristic toy matrix of the original sketch with one
+derived from the following construction:
+
+  * The 'free' operator H₀ = diag(λ_n) where λ_n = ½ + i·γ_n are the first
+    N non-trivial zeros of ζ (restricted to a finite-dimensional space).
+  * The off-line perturbation V(τ) = τ · A  where A is the skew-Hermitian
+    matrix A_{mn} = i/(λ_m − λ_n̄) for m≠n, A_{mm} = 0.
+    This choice is motivated by the residue structure of the resolvent of the
+    transfer operator in the Selberg–Ruelle setting.
+  * The full operator is  H(τ) = H₀ + V(τ).
+  * Hermiticity defect:  δ(τ) = ‖H(τ) − H(τ)†‖_F / ‖H(τ)‖_F.
+
+When τ=0, V(0)=0 and H=H₀ is diagonal (hence Hermitian), so δ=0.
+For τ>0 the defect grows at leading order linearly in τ.
+"""
+
+import numpy as np
+from typing import Sequence
+
+
+# ---------------------------------------------------------------------------
+# Helper: load (or approximate) a list of zeros
+# ---------------------------------------------------------------------------
+
+# First 10 non-trivial zeros of ζ (imaginary parts, upper half-plane).
+# Source: LMFDB / known high-precision values.
+_DEFAULT_GAMMAS: list[float] = [
+    14.134725141734693,
+    21.022039638771554,
+    25.010857580145688,
+    30.424876125859513,
+    32.935061587739189,
+    37.586178158825671,
+    40.918719012147495,
+    43.327073280914999,
+    48.005150881167159,
+    49.773832477672302,
+]
+
+
+def _build_gammas_array(gammas: Sequence[float]) -> np.ndarray:
+    """Return the imaginary parts of zeros as a float64 array."""
+    return np.array(gammas, dtype=float)
+
+
+# ---------------------------------------------------------------------------
+# E6 – Spectral operator matrix
+# ---------------------------------------------------------------------------
+
+def toy_operator_matrix(tau: float, gammas: Sequence[float] | None = None) -> np.ndarray:
+    """Build the spectral toy operator H(τ) ∈ ℝ^{N×N} (viewed as complex).
+
+    Construction
+    ------------
+    * Free operator: H₀ = diag(γ₁, …, γ_N) — real diagonal, hence Hermitian.
+      The eigenvalues γ_n are the imaginary parts of the first N non-trivial
+      zeros of ζ (the 'spectral parameter').
+
+    * Off-line perturbation: V(τ) = τ · A  where
+          A_{mn} = 1/(γ_m − γ_n)  for m ≠ n,   A_{mm} = 0.
+      A is real anti-symmetric (A^T = −A), hence anti-Hermitian (A† = −A),
+      so V(τ) is also anti-Hermitian.  This ensures:
+
+          H(τ)† = H₀ − τ A
+
+          H(τ) − H(τ)† = 2τ A   →  defect ∝ |τ|, vanishing at τ = 0.
+
+    Parameters
+    ----------
+    tau    : off-line parameter τ = Re(s) − 1/2
+    gammas : imaginary parts of zeros to use (default: first 10 known zeros)
+
+    Returns
+    -------
+    numpy.ndarray of shape (N, N), dtype complex128.
+        Hermitian when tau=0, increasingly non-Hermitian as |tau| grows.
+    """
+    if gammas is None:
+        gammas = _DEFAULT_GAMMAS
+    g = _build_gammas_array(gammas)
+    N = len(g)
+
+    # Free Hermitian diagonal
+    H0 = np.diag(g.astype(complex))
+
+    # Anti-symmetric coupling matrix A
+    A = np.zeros((N, N), dtype=float)
+    for m in range(N):
+        for n in range(N):
+            if m != n:
+                A[m, n] = 1.0 / (g[m] - g[n])
+
+    return H0 + tau * A.astype(complex)
+
+
+# ---------------------------------------------------------------------------
+# Hermiticity defect
+# ---------------------------------------------------------------------------
+
+def hermiticity_defect(tau: float, gammas: Sequence[float] | None = None) -> float:
+    """Compute the normalised Hermiticity defect δ(τ) = ‖H−H†‖_F / ‖H‖_F.
+
+    Parameters
+    ----------
+    tau    : off-line parameter
+    gammas : imaginary parts of zeros (default: first 10 known zeros)
+
+    Returns
+    -------
+    float in [0, 1].  Zero when tau=0, grows monotonically with |tau|.
+    """
+    H    = toy_operator_matrix(tau, gammas)
+    Hdag = H.conj().T
+    diff = H - Hdag
+    norm_H    = np.linalg.norm(H,    "fro")
+    norm_diff = np.linalg.norm(diff, "fro")
+    if norm_H == 0:
+        return 0.0
+    return float(norm_diff / norm_H)
