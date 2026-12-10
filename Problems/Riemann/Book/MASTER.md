@@ -20,3 +20,9 @@ For logarithmic moments m_n, define D_r^(k)=det(m_(i+j+k)) for 0<=i,j<r and D_0^
 
 ## Final deliverable specification
 The book itself is the FINAL_ROOT — 1/1 deliverable, not a separate fourth paper plus a book. Papers I–III are independent research chapters; 04-FinalRoot.md is an interim dependency record to be absorbed into the book's final proof chapter. The final volume must compile all relevant definitions, proofs, numerical certificates, Lean sources, dependency audits and historical provenance into one coherent work. Current research edition remains 0/1 until the unconditional theorem is proved and audited. The 1/1 designation is a target, not a current result.
+
+## Superseding four-volume architecture
+- [Volume-I-UniversalPositivity.md](Volume-I-UniversalPositivity.md)
+- [Volume-II-IndependentProducer.md](Volume-II-IndependentProducer.md)
+- [Volume-III-LeanTerminalAudit.md](Volume-III-LeanTerminalAudit.md)
+- [FINAL_ROOT](FINAL_ROOT.md): compilation of all three volumes. Current 0/1, target 1/1.
