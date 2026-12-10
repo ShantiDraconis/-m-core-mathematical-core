@@ -112,6 +112,16 @@ theorem producer_of_mcnf_routes (h : ExternalCycle ∨ ExternalDescent) : Produc
   · exact rh_of_externalCycle hc
   · exact rh_of_externalDescent hd
 
+def ThetaNegativeZeros : Prop :=
+  ∀ x : ℂ, ATK.ClosedMath.Jensen.Theta x = 0 →
+    x.im = 0 ∧ x.re < 0
+
+theorem theta_iff_producer : ThetaNegativeZeros ↔ Producer :=
+  ATK.ClosedMath.Jensen.rh_iff_Theta.symm.trans producer_iff_rh.symm
+
+theorem producer_of_theta (h : ThetaNegativeZeros) : Producer :=
+  theta_iff_producer.mp h
+
 end MCore.RH.UnconditionalProof
 
 #print axioms MCore.RH.UnconditionalProof.producer_iff_rh
@@ -126,3 +136,5 @@ end MCore.RH.UnconditionalProof
 
 #print axioms MCore.RH.UnconditionalProof.rh_of_externalDescent
 #print axioms MCore.RH.UnconditionalProof.producer_of_mcnf_routes
+
+#print axioms MCore.RH.UnconditionalProof.theta_iff_producer
