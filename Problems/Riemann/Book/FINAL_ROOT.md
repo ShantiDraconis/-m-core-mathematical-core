@@ -455,3 +455,7 @@ For conjugate zeros a±ib, put d=u-a. Their contribution to -Im(F'/F) is 2v(d²+
 
 ## Editorial closure and certification ledger
 Mathematical validity, formal verification and institutional recognition are separate. See [logical audit](../../../Foundations/MillenniumLogicalAudit.md) and [Lean audit](../../../Formalization/Foundations/MillenniumLogicalAudit.lean). Regional sign proof: [SU187](../SU187-RegionalSpectralSign.md); [algebraic Lean source](../../../Formalization/Riemann/SU187.lean). Execution source: https://github.com/ShantiDraconis/M-Core/commit/f1af30bb94ec3091ca24c0b92132e240891867b7 . Railway source connected; compilation results pending. Editorial edition closed with explicit open global sign obligation; independent RH certificate 0/1. No institutional recognition required for mathematical derivability.
+
+
+# SU188 — Height-dependent regional extension
+Assume an independently established zero-free height bound |gamma|>=T>=1/2 for every nontrivial zero. With |delta|<=1/2, a+|b|=2delta²-(|gamma|-|delta|)² <= 1/2-(T-1/2)². The SU187 pair formula therefore gives E(w)>0 for Im w>0 and Re w>=1/2-(T-1/2)². This is a conditional quantitative extension on the height bound, not RH. No specific numerical T certified here. Railway deployment 07a7e743-61dc-4b8f-9717-0fc707631fd8 reports SUCCESS and Lean 4.34.1 startup, but no theorem audit marker observed in the retrieved logs.
