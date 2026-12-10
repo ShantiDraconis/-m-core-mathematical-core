@@ -1,0 +1,3 @@
+# SU165 — coupled moment reduction
+
+New deduction from recovered SU154/SU164. For positive integral moments let R=M0 M2/M1² and S=M1 M3/M2². Cauchy–Schwarz gives S≥1. Therefore 15+R(3S−10)≥15−7R. In particular R<15/7 suffices for D2>0, using the exact positive prefactor M1² M2/(1440 M0³) from SU154. Equivalently Var(t²)/E(t²)²<8/7 under the normalized original kernel suffices. At R=15/7, strict S>1 also suffices (strict Cauchy–Schwarz for the positive continuous kernel). This is a sufficient finite-order threshold, not an established estimate for the actual kernel in this note. The threshold does not imply higher Hankel positivity. No Lean compilation or RH claim.
