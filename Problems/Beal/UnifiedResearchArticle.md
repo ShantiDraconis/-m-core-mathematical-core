@@ -22,3 +22,8 @@ Equal reduced exponents are excluded by FLT. The five mixed families are (4,4,p)
 - [OpenMath/BealQ10FreyIntegralModel.lean](https://github.com/ShantiDraconis/m-core-beal/blob/541c4e5fcd926fb1245acffb8b4a499bd89e2ee7/lean/MCore/OpenMath/BealQ10FreyIntegralModel.lean)
 
 Paper derivation of odd-prime minimality and conductor uses standard elliptic-curve theory; no new Lean build. Remaining: 2-adic cases, representation irreducibility, valid level lowering and uniform elimination. Beal remains open.
+
+## 2-adic local reduction: integral normalization branch
+Assume A is even, B odd, 16|A and B≡1 mod 4 (signed root permutations may be used only with their hypotheses checked). The normalized model above has c4'=(1+4d)^2+48e, odd, and Δ'=e²((1+4d)^2+64e). The factor in parentheses is odd, so v₂(Δ')=2v₂(e)=2v₂(A)-8. Hence this model is minimal at 2. If v₂(A)=4, it has good reduction and conductor exponent 0; if v₂(A)>4, it has multiplicative reduction and conductor exponent 1. This follows from the standard minimal-model reduction criterion. The unnormalized model has v₂(c4)=4. Cases v₂(A)=3 and normalization hypotheses not met are not covered by this argument. No universal conductor or modular exclusion is inferred.
+
+Recovered source: [FreyNormalizedInvariants](https://github.com/ShantiDraconis/m-core-beal/blob/541c4e5fcd926fb1245acffb8b4a499bd89e2ee7/lean/MCore/OpenMath/BealQ10FreyNormalizedInvariants.lean), [FreyTwoAdic](https://github.com/ShantiDraconis/m-core-beal/blob/541c4e5fcd926fb1245acffb8b4a499bd89e2ee7/lean/MCore/OpenMath/BealQ10FreyTwoAdic.lean). Paper proof, not newly compiled.
