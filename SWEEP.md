@@ -9,8 +9,8 @@ hypothesis rests on declared axioms, on a vacuous or toy model, or on excluded m
 
 ## Full history (second pass, same day)
 
-All branches of the 49 repositories were fetched with their full history, and every Lean file
-version ever committed was scanned: 17,531 distinct versions, none missing. No declaration that is
+All branches of 61 repositories (40 public, 21 private) were fetched with their full history, and
+every Lean file version ever committed was scanned: 17,727 distinct versions, none missing. No declaration that is
 clean and states an obligation with no hypothesis exists only in history; every such hit is also
 at a branch tip and is discussed below. The obligation-related declarations from clean files are
 listed in [Obligations/INDEX.md](Obligations/INDEX.md) (477 entries).
@@ -30,13 +30,16 @@ listed in [Obligations/INDEX.md](Obligations/INDEX.md) (477 entries).
 
 | Item | Count |
 |---|---|
-| Repositories searched directly | 49 (40 public, 9 private) |
+| Repositories searched directly | 61 (40 public, 21 private), all branches, full history |
 | Branches | 2,827 |
 | Distinct `.lean` files | 12,887 |
 | Declarations that mention a target | 2,351 |
 | Further repositories seen through snapshots inside `mvei-formal-public` | 46 (snapshot dates vary) |
 
-Not searched: about 150 private repositories, most of them with no mathematical content by name.
+Not searched yet: about 35 private repositories whose names point to mathematics, and about 100 whose
+names point to other subjects (portfolios, events, archives), which cannot hold an obligation.
+The 12 private repositories added in the second batch produced no new obligation result: their
+unconditional statements rest on `variable` hypotheses or on declared axioms.
 Private repositories are not named here. Sources excluded by the author's decision of November 2026
 stay out, and so does any non-mathematical or personal material.
 
