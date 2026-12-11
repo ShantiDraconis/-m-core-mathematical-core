@@ -9,7 +9,7 @@ hypothesis rests on declared axioms, on a vacuous or toy model, or on excluded m
 
 ## Full history (second pass, same day)
 
-All branches of 69 repositories (40 public, 29 private) were fetched with their full history, and
+All branches of 77 repositories (40 public, 37 private) were fetched with their full history, and
 every Lean file version ever committed was scanned: 17,727 distinct versions, none missing. No declaration that is
 clean and states an obligation with no hypothesis exists only in history; every such hit is also
 at a branch tip and is discussed below. The obligation-related declarations from clean files are
@@ -30,17 +30,19 @@ listed in [Obligations/INDEX.md](Obligations/INDEX.md) (477 entries).
 
 | Item | Count |
 |---|---|
-| Repositories searched directly | 69 (40 public, 29 private), all branches, full history |
+| Repositories searched directly | 77 (40 public, 37 private), all branches, full history |
 | Branches | 2,827 |
 | Distinct `.lean` files | 12,887 |
 | Declarations that mention a target | 2,351 |
 | Further repositories seen through snapshots inside `mvei-formal-public` | 46 (snapshot dates vary) |
 
-Not searched yet: about 27 private repositories whose names point to mathematics, and about 100 whose
+Not searched yet: about 19 private repositories whose names point to mathematics, and about 100 whose
 names point to other subjects (portfolios, events, archives), which cannot hold an obligation.
 The 12 private repositories added in the second batch produced no new obligation result: their
 unconditional statements rest on `variable` hypotheses or on declared axioms. The 8 of the third
-batch (six `hawking-*`, `millennium-mass-gap-I`, `millennium-regularity-I`) contain no Lean file.
+batch (six `hawking-*`, `millennium-mass-gap-I`, `millennium-regularity-I`) contain no Lean file. In the fourth batch (eight Riemann repositories) the only unconditional
+statements, `RH_unconditional` and `pipeline_complete`, sit in a file with `sorry`; three of those
+repositories contain no Lean file.
 Private repositories are not named here. Sources excluded by the author's decision of November 2026
 stay out, and so does any non-mathematical or personal material.
 
