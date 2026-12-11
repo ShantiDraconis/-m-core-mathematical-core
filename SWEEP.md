@@ -15,6 +15,15 @@ clean and states an obligation with no hypothesis exists only in history; every 
 at a branch tip and is discussed below. The obligation-related declarations from clean files are
 listed in [Obligations/INDEX.md](Obligations/INDEX.md) (477 entries).
 
+## Joined pass (third pass, same day)
+
+The public repositories and the 14 private ones of the fifth batch (54 in all) were put in one
+index, and the routes were joined across repositories. A hypothesis in one repository can be
+discharged by a clean statement in another, as long as both use the same definition. The result is
+in [Obligations/CHAIN.md](Obligations/CHAIN.md). Joining adds no closure beyond RH (external
+proof) and B2 (external FLT proof). Every route for O2, O3 and O4 stops at the producer itself.
+Of the analyses not marked as proofs, none completes a missing step.
+
 ## Method
 
 - First pass: tips of every branch (`--depth 1`). Second pass: full history (above).
@@ -30,19 +39,22 @@ listed in [Obligations/INDEX.md](Obligations/INDEX.md) (477 entries).
 
 | Item | Count |
 |---|---|
-| Repositories searched directly | 77 (40 public, 37 private), all branches, full history |
+| Repositories searched directly | 91 (40 public, 51 private), all branches, full history |
 | Branches | 2,827 |
 | Distinct `.lean` files | 12,887 |
 | Declarations that mention a target | 2,351 |
 | Further repositories seen through snapshots inside `mvei-formal-public` | 46 (snapshot dates vary) |
 
-Not searched yet: about 19 private repositories whose names point to mathematics, and about 100 whose
-names point to other subjects (portfolios, events, archives), which cannot hold an obligation.
+Not searched yet: 171 of the 222 private repositories. Most of them have names that point to
+other subjects (portfolios, events, archives). The workflow `universe-index` in the author's
+workspace covers all 263 repositories in one pass.
 The 12 private repositories added in the second batch produced no new obligation result: their
 unconditional statements rest on `variable` hypotheses or on declared axioms. The 8 of the third
 batch (six `hawking-*`, `millennium-mass-gap-I`, `millennium-regularity-I`) contain no Lean file. In the fourth batch (eight Riemann repositories) the only unconditional
 statements, `RH_unconditional` and `pipeline_complete`, sit in a file with `sorry`; three of those
-repositories contain no Lean file.
+repositories contain no Lean file. In the fifth batch (14 repositories) six contain no Lean file;
+the statements that look unconditional are a Poincaré classification that assumes a producer
+package, and Collatz equivalences in files with `sorry`. None of them concerns O2–O8.
 Private repositories are not named here. Sources excluded by the author's decision of November 2026
 stay out, and so does any non-mathematical or personal material.
 
