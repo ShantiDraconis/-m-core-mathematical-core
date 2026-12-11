@@ -20,7 +20,7 @@ accepted by the Lean kernel using only `propext`, `Classical.choice` and `Quot.s
 | Line | Linking | Bridges | Producer | Gate |
 |---|---|---|---|---|
 | RH | not required | B1 in kernel | O1m from an external proof | PROVED, local build only |
-| Beal | not required | none (direct route); B2, B8 (bridged route) | O2 | OPEN |
+| Beal | not required | none (direct route); B2 external proof, not built; B8 (bridged route) | O2 | OPEN |
 | Navier–Stokes | L1 in kernel | B3 in kernel | O3 | OPEN |
 | P vs NP | L2 in kernel | B4 in kernel | O4 | OPEN |
 | Hodge | L3 missing | B5 published, not formalized | O5 | OPEN |
@@ -55,9 +55,15 @@ Certificate values that can be issued today: `LINES_GREEN 1/7`, `UNIVERSAL_GREEN
 - Statement: `ATK.Conditional.Beal.BealConjecture`.
 - Direct route: O2, `ATK.BealFermatDescent.ExclusaoResidualDescida`, equivalent to Beal by
   `ATK.BealCompleto.beal_incondicional`. Open.
-- Bridged route: B2 `FermatLastTheorem` (Wiles; Taylor–Wiles; FLT(3) and FLT(4) are in
-  Mathlib; the general case is being formalized in ImperialCollegeLondon/FLT), B8 Darmon–Merel
-  (not formalized), plus the residual exclusion `ExclusaoResidualFinal`. Open.
+- Bridged route: B2 `FermatLastTheorem`, B8 Darmon–Merel (not formalized), plus the residual
+  exclusion `ExclusaoResidualFinal`. Open.
+- B2 has a complete external Lean proof,
+  [`anthropics/fermats-last-theorem@6e837e7`](https://github.com/anthropics/fermats-last-theorem).
+  M-Core wires it in on branch `atk/reducoes-externas-20261015` (`atk-fermat/`):
+  `ATK.Fermat.fermat : FermatLastTheorem`. With it, `beal_iff_residual_incondicional` makes Beal
+  equivalent to `ResidualMdcAteDois`, the cases with `mdc(x, y, z) ≤ 2`. Not built (about
+  530 CPU hours), not on M-Core `main`. Credit for FLT is the external authors'. See
+  [SWEEP.md](SWEEP.md).
 
 ### Navier–Stokes
 
@@ -139,6 +145,10 @@ any linking is `CLOSED`.
   24,431 Lean file versions, text search): no proof of O2–O8. The newer Beal and P ≠ NP
   candidates used `sorry` or `axiom`. A statement rewritten under another name could escape a
   text search.
+- Sweep of 2026-12-11 ([SWEEP.md](SWEEP.md)): 49 repositories searched directly, plus snapshots
+  of 46 more; 2,827 branch tips; 12,887 distinct Lean files. No proof of O2–O8. The only new
+  closure is B2 through the external FLT proof. The "final theorem" files for Navier–Stokes,
+  Hodge, BSD, Yang–Mills and P vs NP rest on declared axioms.
 
 ## What would close each open line
 
