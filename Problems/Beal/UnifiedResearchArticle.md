@@ -44,3 +44,11 @@ The historical B01/B02 package at commit 213c5dc100611578c5b7a9e5a28400d9a4fd670
 Sources: [historical chain](https://github.com/ShantiDraconis/m-core-beal/blob/213c5dc100611578c5b7a9e5a28400d9a4fd670f/lean/MCore/BealFinalMathematicalChain.lean), [B01](https://github.com/ShantiDraconis/m-core-beal/blob/213c5dc100611578c5b7a9e5a28400d9a4fd670f/lean/MCore/B01ExactConductorLevelCertificate.lean), [historical status](https://github.com/ShantiDraconis/m-core-beal/blob/213c5dc100611578c5b7a9e5a28400d9a4fd670f/CERTIFICATES/BEAL_FINAL_MATH_CHAIN.json).
 
 Current frontier: exceptional conductor at 2, actual residual irreducibility, genuine level lowering, uniform residual elimination. No terminal certificate or new Lean build. Branch index enumerated 250 entries; content audit not exhaustive.
+
+
+## Arithmetic descent reconciliation (2026-12-11)
+
+Pinned M-Core source: [52eb8aa](https://github.com/ShantiDraconis/M-Core/tree/52eb8aa76401f0c78e96a6ca0a6ac56c2d4dfdf5/atk-kernel/ATK).
+The unconditional equivalence Beal ↔ ExclusaoResidualDescida is refined by BealSeisSeisDois.beal_iff_residual_seis and BealFermatRegular.beal_iff_residual_regular. The latter excludes common exponent divisors 5,7,11,13,17,19 in addition to the earlier descent families. Historical finite signature counts (3..200): 762844 → 799326 → 887152 out of 7762392. These are coverage counts, not proof completion percentages.
+BealCompleto.beal_teorema_completo gives Beal ↔ ExclusaoResidualFinal under explicit FLT and DarmonMerel hypotheses. The regular-prime and (6,6,2) exclusions are already subsumed by those hypotheses; do not double count. The residual final remains open. BealPolinomial.beal_polinomial_char0 proves only the function-field analogue, not the integer conjecture.
+No new kernel compilation or unconditional residual producer is claimed here.
