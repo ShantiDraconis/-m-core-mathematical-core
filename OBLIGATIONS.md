@@ -97,6 +97,25 @@ Certificate values that can be issued today: `LINES_GREEN 1/7`, `UNIVERSAL_GREEN
 - O8, a 4D construction for every compact simple group with OS axioms and clustering `m > 0`:
   open.
 
+## What the proved line carries forward
+
+A proof of `RiemannHypothesis` turns every M-Core theorem of the form `RiemannHypothesis → P` or
+`RiemannHypothesis ↔ P` into `P` with no hypothesis. Logic carries nothing further: no theorem in
+M-Core has RH as a hypothesis for Navier–Stokes, P vs NP, Hodge, BSD or Yang–Mills, so those lines
+gain nothing.
+
+- Already discharged in M-Core: `ATK.HerancaRH` (19 corollaries, 98 equivalences). It is not
+  imported by `ATK.lean`; build it with `lake build ATK.HerancaRH`.
+- Second batch, here: [RHInheritance.lean](Formalization/Riemann/RHInheritance.lean), not
+  compiled. It covers Lindelöf; von Koch with `log²` for ψ, θ and π; Littlewood's oscillation of
+  `ψ(x) − x` and `π(x) − Li(x)`, with infinitely many sign changes; primes in
+  `(x, x + C√x log³x]`; `Σ μ(n) n^{−s} → 1/ζ(s)` for `Re s > 1/2`; the Turán inequalities for Ξ;
+  and the Nyman–Beurling residual below every `ε`.
+- Beal: `ClosedMathFaithful` is `RH ∧ BealConjecture`. With RH proved, it is equivalent to O2
+  alone (`verdeFiel_iff_O2`). The faithful closure now depends only on
+  `ExclusaoResidualDescida`.
+- Still open after RH: the R01 rate `D_N ≤ K / log(N + 2)`, which is stronger than RH.
+
 ## Model dependence
 
 For Navier–Stokes and P vs NP (`ATK.FinalRoot`), and for Hodge, BSD and Yang–Mills
