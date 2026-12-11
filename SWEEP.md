@@ -7,9 +7,17 @@ Answer: one bridge, B2, has an external proof already wired into a branch. No pr
 proved anywhere that was searched. Every declaration that states a Millennium conjecture with no
 hypothesis rests on declared axioms, on a vacuous or toy model, or on excluded middle.
 
+## Full history (second pass, same day)
+
+All branches of the 49 repositories were fetched with their full history, and every Lean file
+version ever committed was scanned: 17,531 distinct versions, none missing. No declaration that is
+clean and states an obligation with no hypothesis exists only in history; every such hit is also
+at a branch tip and is discussed below. The obligation-related declarations from clean files are
+listed in [Obligations/INDEX.md](Obligations/INDEX.md) (477 entries).
+
 ## Method
 
-- Tips of every branch (`--depth 1`). Commit history was not searched.
+- First pass: tips of every branch (`--depth 1`). Second pass: full history (above).
 - Every distinct `.lean` file was parsed for `theorem`, `lemma`, `axiom` and `example` whose
   type mentions a target: the producers O2–O8, the bridges B2 and B5–B8, the official statements
   of the seven lines, or common variants (`P ≠ NP`, `MassGap`, `HodgeConjecture`, …).
@@ -28,8 +36,9 @@ hypothesis rests on declared axioms, on a vacuous or toy model, or on excluded m
 | Declarations that mention a target | 2,351 |
 | Further repositories seen through snapshots inside `mvei-formal-public` | 46 (snapshot dates vary) |
 
-Not searched: about 150 private repositories, most of them with no mathematical content by name,
-and all commit history. Private repositories are not named here.
+Not searched: about 150 private repositories, most of them with no mathematical content by name.
+Private repositories are not named here. Sources excluded by the author's decision of November 2026
+stay out, and so does any non-mathematical or personal material.
 
 ## Results by target
 
