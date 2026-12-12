@@ -32,8 +32,8 @@ Private sources appear here by path and commit only.
 ## Coverage of this pass
 
 - 54 repositories in one index: the 40 public ones and 14 private ones.
-- 3,032 refs and 36,464 file versions, of which 10,875 are distinct Lean versions.
-- 247,896 declarations and 116,993 prose lines.
+- 3,032 refs and 36,464 file versions, of which 10,948 are distinct Lean versions.
+- 249,198 declarations and the prose lines.
 - The other private repositories were searched one by one in earlier passes ([SWEEP.md](../SWEEP.md))
   and have not yet been joined into the single index.
 
@@ -87,7 +87,7 @@ concludes. Full data is in [chain/frontier.json](chain/frontier.json), with the 
 ## Analyses not marked as proofs
 
 For every leaf, the prose of every version (Markdown, TeX, text and Lean comments) was searched
-for statements, proofs or obligation tags that mention it. That gives 798 prose lines. The ones
+for statements, proofs or obligation tags that mention it. That gives 702 prose lines. The ones
 that mention O2, O4 and B8 were read by hand. All of them are one of these:
 
 - an equivalence already in Lean (`beal_incondicional`, `descida_iff_seis`,

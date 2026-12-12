@@ -1,6 +1,6 @@
 {
- "statements": 165635,
- "closed_props": 18543,
+ "statements": 166869,
+ "closed_props": 18636,
  "rounds": 5,
  "targets": {
   "RH": [
@@ -110,6 +110,23 @@
               "open_hyps": [
                "RiemannHypothesis#?7cdd135d ↔ ∀ ε : ℝ, 0 < ε"
               ]
+             },
+             {
+              "by": "ATK.ZeroClasses.BDTaxaTeta.rh_iff_comTaxa_perto",
+              "kind": "theorem",
+              "grade": "file-clean",
+              "source": {
+               "repo": "-m-core-mathematical-core",
+               "path": "Formalization/Riemann/Recovered/Archive/BDTaxaTeta.lean.txt",
+               "commit": "d7745a7789",
+               "at_tip": false,
+               "versions": 1
+              },
+              "line": 74,
+              "schematic": false,
+              "open_hyps": [
+               "RiemannHypothesis#?87955bde ↔ ∀ ε : ℝ, 0 < ε"
+              ]
              }
             ]
            }
@@ -174,6 +191,23 @@
               "schematic": false,
               "open_hyps": [
                "RiemannHypothesis#?7cdd135d ↔ ∀ ε : ℝ, 0 < ε"
+              ]
+             },
+             {
+              "by": "ATK.ZeroClasses.BDTaxaTeta.rh_iff_comTaxa_perto",
+              "kind": "theorem",
+              "grade": "file-clean",
+              "source": {
+               "repo": "-m-core-mathematical-core",
+               "path": "Formalization/Riemann/Recovered/Archive/BDTaxaTeta.lean.txt",
+               "commit": "d7745a7789",
+               "at_tip": false,
+               "versions": 1
+              },
+              "line": 74,
+              "schematic": false,
+              "open_hyps": [
+               "RiemannHypothesis#?87955bde ↔ ∀ ε : ℝ, 0 < ε"
               ]
              }
             ]
@@ -251,6 +285,23 @@
               "open_hyps": [
                "RiemannHypothesis#?7cdd135d ↔ ∀ ε : ℝ, 0 < ε"
               ]
+             },
+             {
+              "by": "ATK.ZeroClasses.BDTaxaTeta.rh_iff_comTaxa_perto",
+              "kind": "theorem",
+              "grade": "file-clean",
+              "source": {
+               "repo": "-m-core-mathematical-core",
+               "path": "Formalization/Riemann/Recovered/Archive/BDTaxaTeta.lean.txt",
+               "commit": "d7745a7789",
+               "at_tip": false,
+               "versions": 1
+              },
+              "line": 74,
+              "schematic": false,
+              "open_hyps": [
+               "RiemannHypothesis#?87955bde ↔ ∀ ε : ℝ, 0 < ε"
+              ]
              }
             ]
            },
@@ -327,6 +378,23 @@
               "open_hyps": [
                "RiemannHypothesis#?7cdd135d ↔ ∀ ε : ℝ, 0 < ε"
               ]
+             },
+             {
+              "by": "ATK.ZeroClasses.BDTaxaTeta.rh_iff_comTaxa_perto",
+              "kind": "theorem",
+              "grade": "file-clean",
+              "source": {
+               "repo": "-m-core-mathematical-core",
+               "path": "Formalization/Riemann/Recovered/Archive/BDTaxaTeta.lean.txt",
+               "commit": "d7745a7789",
+               "at_tip": false,
+               "versions": 1
+              },
+              "line": 74,
+              "schematic": false,
+              "open_hyps": [
+               "RiemannHypothesis#?87955bde ↔ ∀ ε : ℝ, 0 < ε"
+              ]
              }
             ]
            },
@@ -383,6 +451,30 @@
           "expand": [
            {
             "key": "RiemannHypothesis#?7cdd135d ↔ ∀ ε : ℝ, 0 < ε",
+            "status": "OPEN",
+            "routes": []
+           }
+          ]
+         },
+         {
+          "by": "ATK.ZeroClasses.BDTaxaTeta.rh_iff_comTaxa_perto",
+          "kind": "theorem",
+          "grade": "file-clean",
+          "source": {
+           "repo": "-m-core-mathematical-core",
+           "path": "Formalization/Riemann/Recovered/Archive/BDTaxaTeta.lean.txt",
+           "commit": "d7745a7789",
+           "at_tip": false,
+           "versions": 1
+          },
+          "line": 74,
+          "schematic": false,
+          "open_hyps": [
+           "RiemannHypothesis#?87955bde ↔ ∀ ε : ℝ, 0 < ε"
+          ],
+          "expand": [
+           {
+            "key": "RiemannHypothesis#?87955bde ↔ ∀ ε : ℝ, 0 < ε",
             "status": "OPEN",
             "routes": []
            }
@@ -484,7 +576,7 @@
       "source": {
        "repo": "M-Core",
        "path": "atk-kernel/ATK/HerancaRH.lean",
-       "commit": "c06781f2a0",
+       "commit": "8fd79d73ae",
        "at_tip": true,
        "versions": 1
       },
@@ -833,6 +925,60 @@
     ]
    },
    {
+    "key": "RiemannHypothesis#?09ee4c95",
+    "status": "OPEN",
+    "routes": [
+     {
+      "by": "ATK.ATKIBagchi.rh_of_texto",
+      "kind": "theorem",
+      "grade": "file-clean",
+      "source": {
+       "repo": "-m-core-mathematical-core",
+       "path": "Formalization/Riemann/Recovered/Archive/ATKIBagchi.lean.txt",
+       "commit": "8367ee07ef",
+       "at_tip": false,
+       "versions": 1
+      },
+      "line": 248,
+      "schematic": false,
+      "open_hyps": [
+       "(⨅ N#?09ee4c95, Defeito wTexto gTexto N#?09ee4c95) = 0"
+      ],
+      "expand": [
+       {
+        "key": "(⨅ N#?09ee4c95, Defeito wTexto gTexto N#?09ee4c95) = 0",
+        "status": "OPEN",
+        "routes": []
+       }
+      ]
+     },
+     {
+      "by": "ATK.ATKIBagchi.rh_of_texto_eps",
+      "kind": "theorem",
+      "grade": "file-clean",
+      "source": {
+       "repo": "-m-core-mathematical-core",
+       "path": "Formalization/Riemann/Recovered/Archive/ATKIBagchi.lean.txt",
+       "commit": "8367ee07ef",
+       "at_tip": false,
+       "versions": 1
+      },
+      "line": 254,
+      "schematic": false,
+      "open_hyps": [
+       "∀ ε > 0, ∃ N#?09ee4c95, Defeito wTexto gTexto N#?09ee4c95 < ε"
+      ],
+      "expand": [
+       {
+        "key": "∀ ε > 0, ∃ N#?09ee4c95, Defeito wTexto gTexto N#?09ee4c95 < ε",
+        "status": "OPEN",
+        "routes": []
+       }
+      ]
+     }
+    ]
+   },
+   {
     "key": "RiemannHypothesis#?0a04bbbc",
     "status": "OPEN",
     "routes": [
@@ -853,187 +999,23 @@
       "expand": []
      }
     ]
-   },
-   {
-    "key": "RiemannHypothesis#?0a232e53",
-    "status": "OPEN",
-    "routes": [
-     {
-      "by": "ATK.ZeroClasses.PontesRH.rh_iff_Z",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-       "commit": "2223c9b9db",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 49,
-      "schematic": false,
-      "open_hyps": [],
-      "expand": []
-     },
-     {
-      "by": "ATK.ZeroClasses.PontesRH.semZeros_meio_iff_rh",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-       "commit": "2223c9b9db",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 103,
-      "schematic": false,
-      "open_hyps": [],
-      "expand": []
-     },
-     {
-      "by": "ATK.ZeroClasses.PontesRH.rh_iff_c",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-       "commit": "2223c9b9db",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 116,
-      "schematic": false,
-      "open_hyps": [],
-      "expand": []
-     },
-     {
-      "by": "ATK.ZeroClasses.PontesRH.rh_iff_c_le",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-       "commit": "2223c9b9db",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 121,
-      "schematic": false,
-      "open_hyps": [],
-      "expand": []
-     },
-     {
-      "by": "ATK.ZeroClasses.PontesRH.rh_iff_forall",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-       "commit": "2223c9b9db",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 147,
-      "schematic": false,
-      "open_hyps": [],
-      "expand": []
-     },
-     {
-      "by": "ATK.ZeroClasses.PontesRH.passo_iff_rh",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-       "commit": "2223c9b9db",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 159,
-      "schematic": true,
-      "open_hyps": [
-       "0 < δ#?0a232e53"
-      ],
-      "expand": [
-       {
-        "key": "0 < δ#?0a232e53",
-        "status": "OPEN",
-        "routes": []
-       }
-      ]
-     },
-     {
-      "by": "ATK.ZeroClasses.PontesRH.rh_of_hilbertPolya",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-       "commit": "2223c9b9db",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 321,
-      "schematic": false,
-      "open_hyps": [
-       "PontesRH.HilbertPolya"
-      ],
-      "expand": [
-       {
-        "key": "PontesRH.HilbertPolya",
-        "status": "OPEN",
-        "routes": []
-       }
-      ]
-     },
-     {
-      "by": "ATK.ZeroClasses.PontesRH.rh_iff_lambda_zero",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-       "commit": "2223c9b9db",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 291,
-      "schematic": false,
-      "open_hyps": [
-       "PontesRH.PonteDeBruijnNewman",
-       "PontesRH.PonteRodgersTao"
-      ],
-      "expand": [
-       {
-        "key": "PontesRH.PonteDeBruijnNewman",
-        "status": "OPEN",
-        "routes": []
-       },
-       {
-        "key": "PontesRH.PonteRodgersTao",
-        "status": "OPEN",
-        "routes": []
-       }
-      ]
-     }
-    ]
    }
   ],
   "O1m": [
    {
     "key": "Filter.Tendsto Riemann.DN Filter.atTop (nhds 0)",
     "status": "CLOSED",
-    "by": "ATK.Terminal.RH.produtor",
+    "by": "ATK.HerancaRH.herdado_DN",
     "kind": "theorem",
     "grade": "clean",
     "source": {
      "repo": "M-Core",
-     "path": "atk-kernel/ATK/Terminal/RH.lean",
-     "commit": "d9b83549c9",
+     "path": "atk-kernel/ATK/HerancaRH.lean",
+     "commit": "8fd79d73ae",
      "at_tip": true,
      "versions": 1
     },
-    "line": 28,
+    "line": 96,
     "hyps": []
    }
   ],
@@ -1059,33 +1041,17 @@
       "expand": []
      },
      {
-      "by": "ATK.Termos.Beal.exato",
+      "by": "ATK.BealFermat.beal_iff_residual",
       "kind": "theorem",
       "grade": "clean",
       "source": {
        "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_b4-m2d2-reducao-20261015/atk-kernel/ATK/Termos.lean",
-       "commit": "ffc111a3ad",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 85,
-      "schematic": false,
-      "open_hyps": [],
-      "expand": []
-     },
-     {
-      "by": "ATK.ObrigacoesMinimas.beal_obrigacao_iff",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_o1-hypothetical-formalization-20261019/atk-kernel/ATK/ObrigacoesMinimas.lean",
+       "path": "branches/M-Core/atk_reducoes-externas-20261015/atk-kernel/ATK/BealFermat.lean",
        "commit": "671eeeae6e",
        "at_tip": true,
        "versions": 3
       },
-      "line": 91,
+      "line": 70,
       "schematic": false,
       "open_hyps": [],
       "expand": []
@@ -1107,6 +1073,22 @@
       "expand": []
      },
      {
+      "by": "ATK.ClosedMathReal.lacuna_beal_iff",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "imports/M-Core/atk-kernel/ATK/ClosedMathReal.lean",
+       "commit": "48c72c4b0b",
+       "at_tip": true,
+       "versions": 2
+      },
+      "line": 105,
+      "schematic": false,
+      "open_hyps": [],
+      "expand": []
+     },
+     {
       "by": "ATK.Conditional.Beal.beal_iff_gcdLowerBound",
       "kind": "theorem",
       "grade": "clean",
@@ -1123,17 +1105,33 @@
       "expand": []
      },
      {
-      "by": "ATK.ClosedMathReal.lacuna_beal_iff",
+      "by": "ATK.ObrigacoesMinimas.beal_obrigacao_iff",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "M-Core",
+       "path": "audit/language-corrected/atk__hypothesis-ports-20261014/atk-kernel/ATK/ObrigacoesMinimas.lean",
+       "commit": "aa875d9a5d",
+       "at_tip": true,
+       "versions": 1
+      },
+      "line": 100,
+      "schematic": false,
+      "open_hyps": [],
+      "expand": []
+     },
+     {
+      "by": "ATK.Termos.Beal.exato",
       "kind": "theorem",
       "grade": "clean",
       "source": {
        "repo": "atk-math-core-public",
-       "path": "imports/M-Core/atk-kernel/ATK/ClosedMathReal.lean",
-       "commit": "48c72c4b0b",
+       "path": "branches/M-Core/atk_b4-m2d2-reducao-20261015/atk-kernel/ATK/Termos.lean",
+       "commit": "ffc111a3ad",
        "at_tip": true,
-       "versions": 2
+       "versions": 3
       },
-      "line": 105,
+      "line": 85,
       "schematic": false,
       "open_hyps": [],
       "expand": []
@@ -1153,95 +1151,6 @@
       "schematic": false,
       "open_hyps": [],
       "expand": []
-     },
-     {
-      "by": "ATK.Termos.Beal.fecha",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_b4-m2d2-reducao-20261015/atk-kernel/ATK/Termos.lean",
-       "commit": "ffc111a3ad",
-       "at_tip": true,
-       "versions": 3
-      },
-      "line": 81,
-      "schematic": false,
-      "open_hyps": [
-       "Beal.produtor"
-      ],
-      "expand": [
-       {
-        "key": "Beal.produtor",
-        "status": "OPEN",
-        "routes": [
-         {
-          "by": "ATK.Termos.Beal.exato",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-math-core-public",
-           "path": "branches/M-Core/atk_b4-m2d2-reducao-20261015/atk-kernel/ATK/Termos.lean",
-           "commit": "ffc111a3ad",
-           "at_tip": true,
-           "versions": 3
-          },
-          "line": 85,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "ATK.Termos.raiz_iff",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-math-core-public",
-           "path": "branches/M-Core/atk_b4-m2d2-reducao-20261015/atk-kernel/ATK/Termos.lean",
-           "commit": "ffc111a3ad",
-           "at_tip": true,
-           "versions": 3
-          },
-          "line": 433,
-          "schematic": true,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "ATK.Termos.raiz_iff",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-math-core-public",
-           "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/Termos.lean",
-           "commit": "2223c9b9db",
-           "at_tip": true,
-           "versions": 4
-          },
-          "line": 433,
-          "schematic": true,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "ATK.ClosedMathReal.lacuna_beal_iff",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-math-core-public",
-           "path": "imports/M-Core/atk-kernel/ATK/ClosedMathReal.lean",
-           "commit": "48c72c4b0b",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 105,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         }
-        ]
-       }
-      ]
      }
     ]
    },
@@ -1464,21 +1373,6 @@
               "open_hyps": []
              },
              {
-              "by": "MCore.bealConjecture_iff_gcdLowerBoundProducer",
-              "kind": "theorem",
-              "grade": "clean",
-              "source": {
-               "repo": "atk-beal-public",
-               "path": "branches/m-core-beal/atk_material-rigid-integration-20261009/lean/MCore/GCDLowerBoundProducer.lean",
-               "commit": "d8be6fb777",
-               "at_tip": true,
-               "versions": 10
-              },
-              "line": 39,
-              "schematic": false,
-              "open_hyps": []
-             },
-             {
               "by": "MCore.Material.beal_material_iff_endpoint",
               "kind": "theorem",
               "grade": "clean",
@@ -1494,17 +1388,32 @@
               "open_hyps": []
              },
              {
-              "by": "MCore.T15_beal_iff_base_residue_frontier",
+              "by": "MCore.bealConjecture_iff_gcdLowerBoundProducer",
               "kind": "theorem",
               "grade": "clean",
               "source": {
                "repo": "atk-beal-public",
-               "path": "branches/m-core-beal/attack_post-t36e-conductor-level-20260920/lean/MCore/T15.lean",
+               "path": "branches/m-core-beal/atk_material-rigid-integration-20261009/lean/MCore/GCDLowerBoundProducer.lean",
+               "commit": "d8be6fb777",
+               "at_tip": true,
+               "versions": 10
+              },
+              "line": 39,
+              "schematic": false,
+              "open_hyps": []
+             },
+             {
+              "by": "MCore.T22_beal_iff_equal_odd_exponent_two_adic_frontier",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-beal-public",
+               "path": "branches/m-core-beal/attack_post-t36e-conductor-level-20260920/lean/MCore/T22.lean",
                "commit": "d8be6fb777",
                "at_tip": true,
                "versions": 11
               },
-              "line": 159,
+              "line": 223,
               "schematic": false,
               "open_hyps": []
              },
@@ -1524,6 +1433,36 @@
               "open_hyps": []
              },
              {
+              "by": "MCore.T24_beal_iff_frey_discriminant_frontier",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-beal-public",
+               "path": "branches/m-core-beal/attack_post-t36e-conductor-level-20260920/lean/MCore/T24.lean",
+               "commit": "d8be6fb777",
+               "at_tip": true,
+               "versions": 11
+              },
+              "line": 89,
+              "schematic": false,
+              "open_hyps": []
+             },
+             {
+              "by": "MCore.beal_iff_unconditional_claim_certificate",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-beal-public",
+               "path": "branches/m-core-beal/attack_beal-b01-o1-conductor-bridge-20260926/lean/MCore/BealUnconditionalClaimCertificate.lean",
+               "commit": "5ab9e0a634",
+               "at_tip": true,
+               "versions": 2
+              },
+              "line": 56,
+              "schematic": false,
+              "open_hyps": []
+             },
+             {
               "by": "MCore.T12_beal_iff_parity_frontier",
               "kind": "theorem",
               "grade": "clean",
@@ -1537,36 +1476,6 @@
               "line": 145,
               "schematic": false,
               "open_hyps": []
-             },
-             {
-              "by": "MCore.beal_fast_gap_iff_beal",
-              "kind": "theorem",
-              "grade": "clean",
-              "source": {
-               "repo": "atk-beal-public",
-               "path": "branches/m-core-beal/atk_beal-two-sided-resolution-20261001/lean/MCore/BealFastClosureAudit.lean",
-               "commit": "5ab9e0a634",
-               "at_tip": true,
-               "versions": 2
-              },
-              "line": 17,
-              "schematic": false,
-              "open_hyps": []
-             },
-             {
-              "by": "MCore.T10_beal_iff_reduced_frontier",
-              "kind": "theorem",
-              "grade": "clean",
-              "source": {
-               "repo": "atk-beal-public",
-               "path": "branches/m-core-beal/attack_post-t36e-conductor-level-20260920/lean/MCore/T10.lean",
-               "commit": "d8be6fb777",
-               "at_tip": true,
-               "versions": 11
-              },
-              "line": 104,
-              "schematic": false,
-              "open_hyps": []
              }
             ]
            }
@@ -1575,6 +1484,58 @@
         ]
        }
       ]
+     }
+    ]
+   },
+   {
+    "key": "BealConjecture#?1d3ebfaa",
+    "status": "OPEN",
+    "routes": [
+     {
+      "by": "ATK.BealDarmonMerel.beal_iff_residual_dm",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealDarmonMerel.lean",
+       "commit": "2223c9b9db",
+       "at_tip": true,
+       "versions": 9
+      },
+      "line": 99,
+      "schematic": false,
+      "open_hyps": [
+       "BealDarmonMerel.DarmonMerel"
+      ],
+      "expand": [
+       {
+        "key": "BealDarmonMerel.DarmonMerel",
+        "status": "OPEN",
+        "routes": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "BealConjecture#?202ceec6",
+    "status": "OPEN",
+    "routes": [
+     {
+      "by": "ATK.BealSeisSeisDois.beal_iff_residual_seis",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "imports/M-Core/atk-kernel/ATK/BealSeisSeisDois.lean",
+       "commit": "48c72c4b0b",
+       "at_tip": true,
+       "versions": 3
+      },
+      "line": 70,
+      "schematic": false,
+      "open_hyps": [],
+      "expand": []
      }
     ]
    },
@@ -1784,15 +1745,145 @@
           "grade": "clean",
           "source": {
            "repo": "atk-math-core-public",
-           "path": "branches/M-Core/atk_debug-beal-completo-tmp/atk-kernel/ATK/BealCompleto.lean",
-           "commit": "671eeeae6e",
+           "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealCompleto.lean",
+           "commit": "2223c9b9db",
            "at_tip": true,
-           "versions": 2
+           "versions": 8
           },
           "line": 45,
           "schematic": false,
           "open_hyps": [],
           "expand": []
+         },
+         {
+          "by": "ATK.BealCompleto.beal_teorema_completo",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-math-core-public",
+           "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealCompleto.lean",
+           "commit": "2223c9b9db",
+           "at_tip": true,
+           "versions": 8
+          },
+          "line": 61,
+          "schematic": false,
+          "open_hyps": [
+           "DarmonMerel"
+          ],
+          "expand": [
+           {
+            "key": "DarmonMerel",
+            "status": "OPEN",
+            "routes": [
+             {
+              "by": "ATK.DarmonMerelReducao.darmonMerel_iff",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-math-core-public",
+               "path": "imports/M-Core/atk-kernel/ATK/DarmonMerelReducao.lean",
+               "commit": "48c72c4b0b",
+               "at_tip": true,
+               "versions": 2
+              },
+              "line": 164,
+              "schematic": false,
+              "open_hyps": []
+             },
+             {
+              "by": "ATK.DarmonMerelSeis.darmonMerel_iff_reduzido",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-math-core-public",
+               "path": "imports/M-Core/atk-kernel/ATK/DarmonMerelSeis.lean",
+               "commit": "48c72c4b0b",
+               "at_tip": true,
+               "versions": 2
+              },
+              "line": 194,
+              "schematic": false,
+              "open_hyps": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "by": "ATK.BealCompleto.residual_de_beal",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-math-core-public",
+           "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealCompleto.lean",
+           "commit": "2223c9b9db",
+           "at_tip": true,
+           "versions": 8
+          },
+          "line": 71,
+          "schematic": false,
+          "open_hyps": [
+           "BealConjecture#?77059045"
+          ],
+          "expand": [
+           {
+            "key": "BealConjecture#?77059045",
+            "status": "OPEN",
+            "routes": [
+             {
+              "by": "ATK.BealCompleto.beal_incondicional",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-math-core-public",
+               "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealCompleto.lean",
+               "commit": "2223c9b9db",
+               "at_tip": true,
+               "versions": 8
+              },
+              "line": 56,
+              "schematic": false,
+              "open_hyps": []
+             },
+             {
+              "by": "ATK.BealCompleto.beal_teorema_completo",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-math-core-public",
+               "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealCompleto.lean",
+               "commit": "2223c9b9db",
+               "at_tip": true,
+               "versions": 8
+              },
+              "line": 61,
+              "schematic": false,
+              "open_hyps": [
+               "DarmonMerel"
+              ]
+             },
+             {
+              "by": "ATK.BealCompleto.beal_de_pontes_e_residual",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-math-core-public",
+               "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealCompleto.lean",
+               "commit": "2223c9b9db",
+               "at_tip": true,
+               "versions": 8
+              },
+              "line": 66,
+              "schematic": false,
+              "open_hyps": [
+               "DarmonMerel",
+               "BealCompleto.ExclusaoResidualFinal"
+              ]
+             }
+            ]
+           }
+          ]
          },
          {
           "by": "ATK.BealCompleto.beal_teorema_completo",
@@ -2108,29 +2199,6 @@
             ]
            }
           ]
-         },
-         {
-          "by": "ATK.BealCompleto.residual_de_beal",
-          "kind": "theorem",
-          "grade": "file-clean",
-          "source": {
-           "repo": "M-Core",
-           "path": "atk-kernel/ATK/BealCompleto.lean",
-           "commit": "bd0e5614a9",
-           "at_tip": false,
-           "versions": 1
-          },
-          "line": 71,
-          "schematic": false,
-          "open_hyps": [
-           "BealConjecture#?2a7cb8c1"
-          ],
-          "expand": [
-           {
-            "key": "BealConjecture#?2a7cb8c1",
-            "cycle": true
-           }
-          ]
          }
         ]
        }
@@ -2164,22 +2232,6 @@
         "status": "OPEN",
         "routes": [
          {
-          "by": "MCore.BealEffective.exact_remaining_iff_gcdLowerBoundProducer",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-beal-public",
-           "path": "branches/m-core-beal/work_beal-bilateral-mincut-20261005/lean/MCore/BealEffectiveKernel.lean",
-           "commit": "35796030ee",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 64,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
           "by": "MCore.BealEffective.all_gcd3_ne_one_iff_exact_remaining",
           "kind": "theorem",
           "grade": "clean",
@@ -2191,6 +2243,22 @@
            "versions": 2
           },
           "line": 21,
+          "schematic": false,
+          "open_hyps": [],
+          "expand": []
+         },
+         {
+          "by": "MCore.BealEffective.exact_remaining_iff_gcdLowerBoundProducer",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-beal-public",
+           "path": "branches/m-core-beal/work_beal-bilateral-mincut-20261005/lean/MCore/BealEffectiveKernel.lean",
+           "commit": "35796030ee",
+           "at_tip": true,
+           "versions": 2
+          },
+          "line": 64,
           "schematic": false,
           "open_hyps": [],
           "expand": []
@@ -2360,160 +2428,6 @@
       ]
      }
     ]
-   },
-   {
-    "key": "BealConjecture#?59cd8e65",
-    "status": "OPEN",
-    "routes": [
-     {
-      "by": "MCore.BealUniversalControl.closes",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-beal-public",
-       "path": "branches/m-core-beal/attack_beal-b01-o1-conductor-bridge-20260926/lean/MCore/BealProducer.lean",
-       "commit": "d3b37ed629",
-       "at_tip": true,
-       "versions": 2
-      },
-      "line": 34,
-      "schematic": false,
-      "open_hyps": [
-       "BealUniversalControl"
-      ],
-      "expand": [
-       {
-        "key": "BealUniversalControl",
-        "status": "OPEN",
-        "routes": [
-         {
-          "by": "MCore.BealCoveredControlCertificate.toUniversal",
-          "kind": "def",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-beal-public",
-           "path": "branches/m-core-beal/attack_beal-b01-o1-conductor-bridge-20260926/lean/MCore/BealProducer.lean",
-           "commit": "d3b37ed629",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 43,
-          "schematic": true,
-          "open_hyps": [
-           "BealCoveredControlCertificate Family#?59cd8e65"
-          ],
-          "expand": [
-           {
-            "key": "BealCoveredControlCertificate Family#?59cd8e65",
-            "status": "OPEN",
-            "routes": []
-           }
-          ]
-         },
-         {
-          "by": "MCore.BealUniversalProducer.toEndpoint",
-          "kind": "def",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-beal-public",
-           "path": "branches/m-core-beal/attack_beal-b01-o1-conductor-bridge-20260926/lean/MCore/BealProducer.lean",
-           "commit": "d3b37ed629",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 196,
-          "schematic": false,
-          "open_hyps": [
-           "BealUniversalProducer"
-          ],
-          "expand": [
-           {
-            "key": "BealUniversalProducer",
-            "status": "OPEN",
-            "routes": []
-           }
-          ]
-         },
-         {
-          "by": "MCore.BealProducerSelector.toEndpoint",
-          "kind": "def",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-beal-public",
-           "path": "branches/m-core-beal/attack_beal-b01-o1-conductor-bridge-20260926/lean/MCore/BealProducer.lean",
-           "commit": "d3b37ed629",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 223,
-          "schematic": true,
-          "open_hyps": [
-           "BealProducerSelector C#?59cd8e65"
-          ],
-          "expand": [
-           {
-            "key": "BealProducerSelector C#?59cd8e65",
-            "status": "OPEN",
-            "routes": []
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "BealConjecture#?5b638b82",
-    "status": "OPEN",
-    "routes": [
-     {
-      "by": "MCore.BealEffective.OpenMath.ATK_all_answers_close_beal",
-      "kind": "theorem",
-      "grade": "clean",
-      "source": {
-       "repo": "atk-beal-public",
-       "path": "branches/m-core-beal/work_beal-bilateral-mincut-20261005/open_math/Beal_ATK_ForcedQuestions.lean",
-       "commit": "35796030ee",
-       "at_tip": true,
-       "versions": 2
-      },
-      "line": 84,
-      "schematic": false,
-      "open_hyps": [
-       "OpenMath.ATK_Q1_AllFour",
-       "OpenMath.ATK_Q2_EqualOddPrime",
-       "OpenMath.ATK_Q3_TwoFourPrime",
-       "OpenMath.ATK_Q4_OneFourEqual",
-       "OpenMath.ATK_Q5_OneFourDistinct",
-       "OpenMath.ATK_Q6_TwoEqualOdd",
-       "OpenMath.ATK_Q7_ThreeDistinctOdd"
-      ],
-      "expand": [
-       {
-        "key": "OpenMath.ATK_Q1_AllFour",
-        "status": "OPEN",
-        "routes": []
-       },
-       {
-        "key": "OpenMath.ATK_Q2_EqualOddPrime",
-        "status": "OPEN",
-        "routes": []
-       },
-       {
-        "key": "OpenMath.ATK_Q3_TwoFourPrime",
-        "status": "OPEN",
-        "routes": []
-       },
-       {
-        "key": "OpenMath.ATK_Q4_OneFourEqual",
-        "status": "OPEN",
-        "routes": []
-       }
-      ]
-     }
-    ]
    }
   ],
   "O2": [
@@ -2538,17 +2452,49 @@
       "expand": []
      },
      {
-      "by": "ATK.FinalRoot.verde_fiel_iff",
+      "by": "ATK.BealFermatDescent.residual442_iff_descida",
       "kind": "theorem",
       "grade": "clean",
       "source": {
        "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/FinalRoot.lean",
+       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealFermatDescent.lean",
        "commit": "2223c9b9db",
        "at_tip": true,
-       "versions": 6
+       "versions": 10
       },
-      "line": 101,
+      "line": 63,
+      "schematic": false,
+      "open_hyps": [],
+      "expand": []
+     },
+     {
+      "by": "ATK.BealFermatDescent.beal_iff_residual_descida",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealFermatDescent.lean",
+       "commit": "2223c9b9db",
+       "at_tip": true,
+       "versions": 10
+      },
+      "line": 75,
+      "schematic": false,
+      "open_hyps": [],
+      "expand": []
+     },
+     {
+      "by": "ATK.BealFermatDescent.descida_iff_pairwise",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealFermatDescent.lean",
+       "commit": "2223c9b9db",
+       "at_tip": true,
+       "versions": 10
+      },
+      "line": 85,
       "schematic": false,
       "open_hyps": [],
       "expand": []
@@ -2558,13 +2504,13 @@
       "kind": "theorem",
       "grade": "clean",
       "source": {
-       "repo": "atk-math-core-public",
-       "path": "branches/M-Core/atk_o1-hypothetical-formalization-20261019/atk-kernel/ATK/ObrigacoesMinimas.lean",
-       "commit": "671eeeae6e",
+       "repo": "M-Core",
+       "path": "audit/language-corrected/atk__hypothesis-ports-20261014/atk-kernel/ATK/ObrigacoesMinimas.lean",
+       "commit": "aa875d9a5d",
        "at_tip": true,
-       "versions": 3
+       "versions": 1
       },
-      "line": 91,
+      "line": 100,
       "schematic": false,
       "open_hyps": [],
       "expand": []
@@ -2584,6 +2530,22 @@
       "schematic": false,
       "open_hyps": [],
       "expand": []
+     },
+     {
+      "by": "ATK.FinalRoot.verde_fiel_iff",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/FinalRoot.lean",
+       "commit": "2223c9b9db",
+       "at_tip": true,
+       "versions": 6
+      },
+      "line": 101,
+      "schematic": false,
+      "open_hyps": [],
+      "expand": []
      }
     ]
    },
@@ -2591,6 +2553,38 @@
     "key": "ExclusaoResidualDescida",
     "status": "OPEN",
     "routes": [
+     {
+      "by": "ATK.BealSeisSeisDois.descida_iff_seis",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "imports/M-Core/atk-kernel/ATK/BealSeisSeisDois.lean",
+       "commit": "48c72c4b0b",
+       "at_tip": true,
+       "versions": 3
+      },
+      "line": 60,
+      "schematic": false,
+      "open_hyps": [],
+      "expand": []
+     },
+     {
+      "by": "ATK.BealCompleto.beal_incondicional",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealCompleto.lean",
+       "commit": "2223c9b9db",
+       "at_tip": true,
+       "versions": 8
+      },
+      "line": 56,
+      "schematic": false,
+      "open_hyps": [],
+      "expand": []
+     },
      {
       "by": "ATK.BealCompleto.beal_incondicional",
       "kind": "theorem",
@@ -2638,6 +2632,30 @@
       "schematic": false,
       "open_hyps": [],
       "expand": []
+     },
+     {
+      "by": "ATK.BealDarmonMerel.descida_iff_dm",
+      "kind": "theorem",
+      "grade": "clean",
+      "source": {
+       "repo": "atk-math-core-public",
+       "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/BealDarmonMerel.lean",
+       "commit": "2223c9b9db",
+       "at_tip": true,
+       "versions": 9
+      },
+      "line": 85,
+      "schematic": false,
+      "open_hyps": [
+       "BealDarmonMerel.DarmonMerel"
+      ],
+      "expand": [
+       {
+        "key": "BealDarmonMerel.DarmonMerel",
+        "status": "OPEN",
+        "routes": []
+       }
+      ]
      }
     ]
    }
@@ -3682,6 +3700,147 @@
           ]
          },
          {
+          "by": "MCore.Real.P02ExactCompilerSemantics.uniformExactCompilerSemantics_closes_P02",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-p-vs-np-public",
+           "path": "branches/m-core-p-vs-np/atk_g21-final-integration-clean-20260930/lean/MCore/Real/P02ExactCompilerSemantics.lean",
+           "commit": "e33a886462",
+           "at_tip": true,
+           "versions": 3
+          },
+          "line": 99,
+          "schematic": false,
+          "open_hyps": [
+           "P02ExactCompilerSemantics.UniformExactCompilerSemantics"
+          ],
+          "expand": [
+           {
+            "key": "P02ExactCompilerSemantics.UniformExactCompilerSemantics",
+            "status": "OPEN",
+            "routes": []
+           }
+          ]
+         },
+         {
+          "by": "MCore.Real.OpenMathCore.terminalArchitecture_implies_P02",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-p-vs-np-public",
+           "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/OpenMathCore/TerminalArchitecture.lean",
+           "commit": "3b2edfd74d",
+           "at_tip": true,
+           "versions": 2
+          },
+          "line": 37,
+          "schematic": false,
+          "open_hyps": [
+           "TerminalArchitecture"
+          ],
+          "expand": [
+           {
+            "key": "TerminalArchitecture",
+            "status": "OPEN",
+            "routes": []
+           }
+          ]
+         },
+         {
+          "by": "MCore.Real.P02KleeneCookLevinBridge.uniformCookLevinBridge_closes_P02",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-p-vs-np-public",
+           "path": "branches/m-core-p-vs-np/atk_g21-same-input-core-close-20260930/lean/MCore/Real/P02KleeneCookLevinBridge.lean",
+           "commit": "e33a886462",
+           "at_tip": true,
+           "versions": 4
+          },
+          "line": 114,
+          "schematic": false,
+          "open_hyps": [
+           "UniformCookLevinSameInputBridge"
+          ],
+          "expand": [
+           {
+            "key": "UniformCookLevinSameInputBridge",
+            "status": "OPEN",
+            "routes": [
+             {
+              "by": "MCore.Real.P02FinalProofProducer.Producer.toUniformBridge",
+              "kind": "def",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-p-vs-np-public",
+               "path": "branches/m-core-p-vs-np/atk_g21-same-input-core-close-20260930/lean/MCore/Real/P02FinalProofProducer.lean",
+               "commit": "e33a886462",
+               "at_tip": true,
+               "versions": 3
+              },
+              "line": 60,
+              "schematic": false,
+              "open_hyps": [
+               "Producer#501f6275"
+              ]
+             },
+             {
+              "by": "MCore.Real.P02FinalProofProducer.Producer.toUniformBridge",
+              "kind": "def",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-p-vs-np-public",
+               "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/P02FinalProofProducer.lean",
+               "commit": "3b2edfd74d",
+               "at_tip": true,
+               "versions": 3
+              },
+              "line": 118,
+              "schematic": false,
+              "open_hyps": [
+               "Producer#e4e398f2"
+              ]
+             },
+             {
+              "by": "MCore.Real.P02TerminalReduction.P02ReducedClosureData.toUniformCookLevinBridge",
+              "kind": "def",
+              "grade": "clean",
+              "source": {
+               "repo": "m-core-p-vs-np",
+               "path": "lean/MCore/Real/P02TerminalReduction.lean",
+               "commit": "dbe21c4ddf",
+               "at_tip": true,
+               "versions": 1
+              },
+              "line": 41,
+              "schematic": false,
+              "open_hyps": [
+               "P02ReducedClosureData"
+              ]
+             },
+             {
+              "by": "MCore.Real.P02TargetClosure.P02ClosureData.toUniformBridge",
+              "kind": "def",
+              "grade": "clean",
+              "source": {
+               "repo": "m-core-p-vs-np",
+               "path": "lean/MCore/Real/P02TargetClosure.lean",
+               "commit": "0313146273",
+               "at_tip": true,
+               "versions": 1
+              },
+              "line": 26,
+              "schematic": false,
+              "open_hyps": [
+               "P02ClosureData"
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
           "by": "MCore.Real.P02TheoremEnablement.TheoremEnablementCertificate.toP02Target",
           "kind": "def",
           "grade": "clean",
@@ -3724,135 +3883,29 @@
           ]
          },
          {
-          "by": "MCore.Real.P02KleeneSelfReferenceBridge.kleene_bridge_closes_P02",
+          "by": "MCore.Real.P02DiagonalCompilerFrontierV2.diagonalCompilerV2_closes_p02",
           "kind": "theorem",
           "grade": "clean",
           "source": {
            "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_pnp-kleene-sat-bridge-20260926/lean/MCore/Real/P02KleeneSelfReferenceBridge.lean",
-           "commit": "e33a886462",
+           "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/P02DiagonalCompilerFrontierV2.lean",
+           "commit": "3b2edfd74d",
            "at_tip": true,
-           "versions": 3
+           "versions": 4
           },
-          "line": 63,
+          "line": 31,
           "schematic": false,
           "open_hyps": [
-           "KleeneToSATBridge"
+           "DiagonalCompilerV2"
           ],
           "expand": [
            {
-            "key": "KleeneToSATBridge",
+            "key": "DiagonalCompilerV2",
             "status": "OPEN",
             "routes": [
              {
-              "by": "MCore.Real.P02KleeneBridgeAudit.diagonalFamilyToKleeneBridge",
+              "by": "MCore.Real.P02G21ExpandedTree.semanticRootToDiagonalCompilerV2",
               "kind": "def",
-              "grade": "clean",
-              "source": {
-               "repo": "atk-p-vs-np-public",
-               "path": "branches/m-core-p-vs-np/atk_next-pnp-finite-clock-explicit-coding-20260928/lean/MCore/Real/P02KleeneBridgeAudit.lean",
-               "commit": "e33a886462",
-               "at_tip": true,
-               "versions": 3
-              },
-              "line": 16,
-              "schematic": false,
-              "open_hyps": [
-               "DiagonalFamily"
-              ]
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "by": "MCore.Real.SemanticSelfQuotation.SemanticSelfQuotation.closesP02",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/SemanticSelfQuotation.lean",
-           "commit": "3b2edfd74d",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 103,
-          "schematic": false,
-          "open_hyps": [
-           "SemanticSelfQuotation"
-          ],
-          "expand": [
-           {
-            "key": "SemanticSelfQuotation",
-            "status": "OPEN",
-            "routes": []
-           }
-          ]
-         },
-         {
-          "by": "MCore.Real.P02KleeneBridgeFrontier.candidate_coding_bridge_closes_p02",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p01-real-neg-macro/lean/MCore/Real/P02KleeneBridgeFrontier.lean",
-           "commit": "f764fadf6e",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 64,
-          "schematic": false,
-          "open_hyps": [
-           "P02KleeneBridgeFrontier.CandidateCodingBridgeGap"
-          ],
-          "expand": [
-           {
-            "key": "P02KleeneBridgeFrontier.CandidateCodingBridgeGap",
-            "status": "OPEN",
-            "routes": [
-             {
-              "by": "MCore.Real.P02KleeneBridgeFrontier.candidate_coding_bridge_gap_iff_semantic_self_embedding_gap",
-              "kind": "theorem",
-              "grade": "clean",
-              "source": {
-               "repo": "atk-p-vs-np-public",
-               "path": "branches/m-core-p-vs-np/atk_p01-real-neg-macro/lean/MCore/Real/P02KleeneBridgeFrontier.lean",
-               "commit": "f764fadf6e",
-               "at_tip": true,
-               "versions": 2
-              },
-              "line": 50,
-              "schematic": false,
-              "open_hyps": []
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "by": "MCore.Real.P02SelfCodeExistence.self_code_existence_closes_p02",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/P02SelfCodeExistence.lean",
-           "commit": "3b2edfd74d",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 51,
-          "schematic": false,
-          "open_hyps": [
-           "P02SelfCodeExistence.SelfCodeExistence"
-          ],
-          "expand": [
-           {
-            "key": "P02SelfCodeExistence.SelfCodeExistence",
-            "status": "OPEN",
-            "routes": [
-             {
-              "by": "MCore.Real.P02G21ExpandedTree.semanticRoot_iff_selfCodeExistence",
-              "kind": "theorem",
               "grade": "clean",
               "source": {
                "repo": "atk-p-vs-np-public",
@@ -3861,25 +3914,61 @@
                "at_tip": true,
                "versions": 2
               },
-              "line": 32,
+              "line": 37,
               "schematic": false,
-              "open_hyps": []
+              "open_hyps": [
+               "P02G21ExpandedTree.G21SemanticRoot"
+              ]
              },
              {
-              "by": "MCore.Real.P02SelfCodeExistence.semantic_fixed_points_give_self_code",
-              "kind": "theorem",
+              "by": "MCore.Real.OpenMathCore.SameInputClosure.toDiagonalCompilerV2",
+              "kind": "def",
               "grade": "clean",
               "source": {
                "repo": "atk-p-vs-np-public",
-               "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/P02SelfCodeExistence.lean",
+               "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/OpenMathCore/SameInputClosure.lean",
                "commit": "3b2edfd74d",
                "at_tip": true,
                "versions": 2
               },
-              "line": 63,
+              "line": 24,
               "schematic": false,
               "open_hyps": [
-               "P02SelfCodeExistence.SemanticFixedPointExistence"
+               "SameInputClosure#22fd10dd"
+              ]
+             },
+             {
+              "by": "MCore.Real.SemanticSelfQuotation.SemanticSelfQuotation.toDiagonalCompilerV2",
+              "kind": "def",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-p-vs-np-public",
+               "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/SemanticSelfQuotation.lean",
+               "commit": "3b2edfd74d",
+               "at_tip": true,
+               "versions": 2
+              },
+              "line": 81,
+              "schematic": false,
+              "open_hyps": [
+               "SemanticSelfQuotation"
+              ]
+             },
+             {
+              "by": "MCore.Real.OpenMathCore.SameInputClosure.toDiagonalCompilerV2",
+              "kind": "def",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-p-vs-np-public",
+               "path": "branches/m-core-p-vs-np/atk_next-pnp-finite-clock-explicit-coding-20260928/lean/MCore/Real/OpenMathCore/SameInputClosure.lean",
+               "commit": "a46cd5e5c5",
+               "at_tip": true,
+               "versions": 2
+              },
+              "line": 24,
+              "schematic": false,
+              "open_hyps": [
+               "SameInputClosure#41d84776"
               ]
              }
             ]
@@ -3936,22 +4025,6 @@
         "status": "OPEN",
         "routes": [
          {
-          "by": "MCore.Real.P02G21ExpandedTree.g21_iff_universalFailure",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/P02G21ExpandedTree.lean",
-           "commit": "3b2edfd74d",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 94,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
           "by": "MCore.Real.P02OpenMathIdentity.universalFailure_iff_sat_not_in_p",
           "kind": "theorem",
           "grade": "clean",
@@ -3963,6 +4036,22 @@
            "versions": 2
           },
           "line": 71,
+          "schematic": false,
+          "open_hyps": [],
+          "expand": []
+         },
+         {
+          "by": "MCore.Real.P02G21ExpandedTree.g21_iff_universalFailure",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-p-vs-np-public",
+           "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/P02G21ExpandedTree.lean",
+           "commit": "3b2edfd74d",
+           "at_tip": true,
+           "versions": 2
+          },
+          "line": 94,
           "schematic": false,
           "open_hyps": [],
           "expand": []
@@ -4138,7 +4227,7 @@
               "source": {
                "repo": "m-core-p-vs-np",
                "path": "lean/MCore/Real/P02RejectionImageEscape.lean",
-               "commit": "879f1f1c13",
+               "commit": "428c5ddd0b",
                "at_tip": false,
                "versions": 1
               },
@@ -4168,7 +4257,7 @@
               "source": {
                "repo": "m-core-p-vs-np",
                "path": "lean/MCore/Real/P02RejectionImageEscape.lean",
-               "commit": "202b6e2618",
+               "commit": "428c5ddd0b",
                "at_tip": false,
                "versions": 1
               },
@@ -4292,21 +4381,6 @@
               "open_hyps": []
              },
              {
-              "by": "MCore.Real.P02RejectionImageOrbit.terminalEndpoint_iff_oddSemanticRecurrence",
-              "kind": "theorem",
-              "grade": "dirty-import",
-              "source": {
-               "repo": "atk-p-vs-np-public",
-               "path": "branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/lean/MCore/Real/P02RejectionImageOrbit.lean",
-               "commit": "3b2edfd74d",
-               "at_tip": true,
-               "versions": 2
-              },
-              "line": 99,
-              "schematic": false,
-              "open_hyps": []
-             },
-             {
               "by": "MCore.Real.P02RejectionImageEscape.terminal_inhabitance_exact",
               "kind": "theorem",
               "grade": "dirty-import",
@@ -4318,6 +4392,21 @@
                "versions": 2
               },
               "line": 136,
+              "schematic": false,
+              "open_hyps": []
+             },
+             {
+              "by": "MCore.Real.P02RejectionImageOrbit.terminalEndpoint_iff_oddSemanticRecurrence",
+              "kind": "theorem",
+              "grade": "dirty-import",
+              "source": {
+               "repo": "atk-p-vs-np-public",
+               "path": "branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/lean/MCore/Real/P02RejectionImageOrbit.lean",
+               "commit": "3b2edfd74d",
+               "at_tip": true,
+               "versions": 2
+              },
+              "line": 99,
               "schematic": false,
               "open_hyps": []
              }
@@ -4518,44 +4607,26 @@
           ]
          },
          {
-          "by": "MCore.Real.P02KleeneSelfReferenceBridge.kleene_bridge_closes_G21",
+          "by": "MCore.Real.P02FinalProofProducer.Producer.toG21",
           "kind": "theorem",
           "grade": "clean",
           "source": {
            "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_pnp-kleene-sat-bridge-20260926/lean/MCore/Real/P02KleeneSelfReferenceBridge.lean",
+           "path": "branches/m-core-p-vs-np/atk_g21-same-input-core-close-20260930/lean/MCore/Real/P02FinalProofProducer.lean",
            "commit": "e33a886462",
            "at_tip": true,
            "versions": 3
           },
-          "line": 58,
+          "line": 79,
           "schematic": false,
           "open_hyps": [
-           "KleeneToSATBridge"
+           "Producer#501f6275"
           ],
           "expand": [
            {
-            "key": "KleeneToSATBridge",
+            "key": "Producer#501f6275",
             "status": "OPEN",
-            "routes": [
-             {
-              "by": "MCore.Real.P02KleeneBridgeAudit.diagonalFamilyToKleeneBridge",
-              "kind": "def",
-              "grade": "clean",
-              "source": {
-               "repo": "atk-p-vs-np-public",
-               "path": "branches/m-core-p-vs-np/atk_next-pnp-finite-clock-explicit-coding-20260928/lean/MCore/Real/P02KleeneBridgeAudit.lean",
-               "commit": "e33a886462",
-               "at_tip": true,
-               "versions": 3
-              },
-              "line": 16,
-              "schematic": false,
-              "open_hyps": [
-               "DiagonalFamily"
-              ]
-             }
-            ]
+            "routes": []
            }
           ]
          },
@@ -4626,26 +4697,44 @@
           ]
          },
          {
-          "by": "MCore.Real.P02FinalProofProducer.Producer.toG21",
+          "by": "MCore.Real.P02KleeneSelfReferenceBridge.kleene_bridge_closes_G21",
           "kind": "theorem",
           "grade": "clean",
           "source": {
            "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_g21-same-input-core-close-20260930/lean/MCore/Real/P02FinalProofProducer.lean",
+           "path": "branches/m-core-p-vs-np/atk_pnp-kleene-sat-bridge-20260926/lean/MCore/Real/P02KleeneSelfReferenceBridge.lean",
            "commit": "e33a886462",
            "at_tip": true,
            "versions": 3
           },
-          "line": 79,
+          "line": 58,
           "schematic": false,
           "open_hyps": [
-           "Producer#501f6275"
+           "KleeneToSATBridge"
           ],
           "expand": [
            {
-            "key": "Producer#501f6275",
+            "key": "KleeneToSATBridge",
             "status": "OPEN",
-            "routes": []
+            "routes": [
+             {
+              "by": "MCore.Real.P02KleeneBridgeAudit.diagonalFamilyToKleeneBridge",
+              "kind": "def",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-p-vs-np-public",
+               "path": "branches/m-core-p-vs-np/atk_next-pnp-finite-clock-explicit-coding-20260928/lean/MCore/Real/P02KleeneBridgeAudit.lean",
+               "commit": "e33a886462",
+               "at_tip": true,
+               "versions": 3
+              },
+              "line": 16,
+              "schematic": false,
+              "open_hyps": [
+               "DiagonalFamily"
+              ]
+             }
+            ]
            }
           ]
          },
@@ -4678,194 +4767,138 @@
       ]
      },
      {
-      "by": "MCore.Real.P02AfterP01Frontier.p02_closes_internal_after_frozen_p01",
+      "by": "MCore.Real.P02KleeneUniversalBridge.kleene_bridge_closes_internal_endpoint",
       "kind": "theorem",
       "grade": "clean",
       "source": {
        "repo": "atk-p-vs-np-public",
-       "path": "branches/m-core-p-vs-np/atk_p02-after-p01-20261001/lean/MCore/Real/P02AfterP01Frontier.lean",
+       "path": "branches/m-core-p-vs-np/atk_p02-effective-bridge-bidirectional-20261001/lean/MCore/Real/P02KleeneUniversalBridge.lean",
        "commit": "e33a886462",
        "at_tip": true,
        "versions": 2
       },
-      "line": 29,
+      "line": 116,
       "schematic": false,
       "open_hyps": [
-       "P02Target"
+       "KleeneUniversalBridge"
       ],
       "expand": [
        {
-        "key": "P02Target",
+        "key": "KleeneUniversalBridge",
         "status": "OPEN",
-        "routes": [
-         {
-          "by": "MCore.Real.P02G21G22Attack.g21_pointwise_iff_p02_target",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p01-real-neg-macro/lean/MCore/Real/P02G21G22Attack.lean",
-           "commit": "f764fadf6e",
-           "at_tip": true,
-           "versions": 25
-          },
-          "line": 32,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "MCore.Real.P02AfterP01Frontier.remaining_material_gap_iff_p02",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p02-after-p01-20261001/lean/MCore/Real/P02AfterP01Frontier.lean",
-           "commit": "e33a886462",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 22,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "MCore.Real.P02WitnessChain.universalWitnessExists_iff_p02Target",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_g21-same-input-core-close-20260930/lean/MCore/Real/P02UniversalWitnessChain.lean",
-           "commit": "e33a886462",
-           "at_tip": true,
-           "versions": 8
-          },
-          "line": 61,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "MCore.Real.P02LiveFrontierAfterFirewall.liveTarget_iff_p02",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_g21-final-integration-clean-20260930/lean/MCore/Real/P02LiveFrontierAfterFirewall.lean",
-           "commit": "e33a886462",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 23,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "MCore.Real.P02G21ExpandedTree.g21_iff_p02",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/P02G21ExpandedTree.lean",
-           "commit": "3b2edfd74d",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 99,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "MCore.Real.P02G21ExpandedTree.p02_iff_sat_not_in_p",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/lean/MCore/Real/P02G21ExpandedTree.lean",
-           "commit": "3b2edfd74d",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 105,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "MCore.Real.P02UniversalTheoremAudit.universalWitness_is_exact_P02",
-          "kind": "theorem",
-          "grade": "clean",
-          "source": {
-           "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_g21-final-integration-clean-20260930/lean/MCore/Real/P02UniversalTheoremAudit.lean",
-           "commit": "e33a886462",
-           "at_tip": true,
-           "versions": 2
-          },
-          "line": 20,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         },
-         {
-          "by": "MCore.Real.P02UniversalTheoremAudit.universalWitness_is_exact_P02",
-          "kind": "theorem",
-          "grade": "file-clean",
-          "source": {
-           "repo": "m-core-p-vs-np",
-           "path": "lean/MCore/Real/P02UniversalTheoremAudit.lean",
-           "commit": "f4cbd2a799",
-           "at_tip": false,
-           "versions": 1
-          },
-          "line": 20,
-          "schematic": false,
-          "open_hyps": [],
-          "expand": []
-         }
-        ]
+        "routes": []
        }
       ]
      },
      {
-      "by": "MCore.Real.P02AfterP01Frontier.g21_closes_internal_after_frozen_p01",
+      "by": "MCore.Real.P02FiniteDescriptorResidualCore.residual_closes_internal_endpoint",
       "kind": "theorem",
       "grade": "clean",
       "source": {
        "repo": "atk-p-vs-np-public",
-       "path": "branches/m-core-p-vs-np/atk_p02-after-p01-20261001/lean/MCore/Real/P02AfterP01Frontier.lean",
-       "commit": "e33a886462",
+       "path": "branches/m-core-p-vs-np/atk_p01-post-mincut-advance-20261001/lean/MCore/Real/P02FiniteDescriptorResidualCore.lean",
+       "commit": "6dfcfe14d8",
        "at_tip": true,
        "versions": 2
       },
-      "line": 36,
+      "line": 112,
       "schematic": false,
       "open_hyps": [
-       "G21Pointwise#?78573d76"
+       "P02FiniteDescriptorResidualCore.FiniteDescriptorResidual"
       ],
       "expand": [
        {
-        "key": "G21Pointwise#?78573d76",
+        "key": "P02FiniteDescriptorResidualCore.FiniteDescriptorResidual",
         "status": "OPEN",
         "routes": [
          {
-          "by": "MCore.Real.P02AfterP01Frontier.remaining_material_gap_iff_g21",
+          "by": "MCore.Real.P02FiniteDescriptorResidualCore.residual_iff_finiteDescriptorFailure",
           "kind": "theorem",
           "grade": "clean",
           "source": {
            "repo": "atk-p-vs-np-public",
-           "path": "branches/m-core-p-vs-np/atk_p02-after-p01-20261001/lean/MCore/Real/P02AfterP01Frontier.lean",
-           "commit": "e33a886462",
+           "path": "branches/m-core-p-vs-np/atk_p01-post-mincut-advance-20261001/lean/MCore/Real/P02FiniteDescriptorResidualCore.lean",
+           "commit": "6dfcfe14d8",
            "at_tip": true,
            "versions": 2
           },
-          "line": 17,
+          "line": 101,
           "schematic": false,
           "open_hyps": [],
           "expand": []
+         },
+         {
+          "by": "MCore.Real.P02FiniteDescriptorResidualCore.residual_iff_universalFailure",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-p-vs-np-public",
+           "path": "branches/m-core-p-vs-np/atk_p01-post-mincut-advance-20261001/lean/MCore/Real/P02FiniteDescriptorResidualCore.lean",
+           "commit": "6dfcfe14d8",
+           "at_tip": true,
+           "versions": 2
+          },
+          "line": 107,
+          "schematic": false,
+          "open_hyps": [],
+          "expand": []
+         },
+         {
+          "by": "MCore.Real.P02FiniteDescriptorResidualCore.finiteDescriptorFailure_implies_residual",
+          "kind": "theorem",
+          "grade": "clean",
+          "source": {
+           "repo": "atk-p-vs-np-public",
+           "path": "branches/m-core-p-vs-np/atk_p01-post-mincut-advance-20261001/lean/MCore/Real/P02FiniteDescriptorResidualCore.lean",
+           "commit": "6dfcfe14d8",
+           "at_tip": true,
+           "versions": 2
+          },
+          "line": 89,
+          "schematic": false,
+          "open_hyps": [
+           "FiniteDescriptorFailure"
+          ],
+          "expand": [
+           {
+            "key": "FiniteDescriptorFailure",
+            "status": "OPEN",
+            "routes": [
+             {
+              "by": "MCore.Real.P02FiniteDescriptorResidualCore.residual_iff_finiteDescriptorFailure",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-p-vs-np-public",
+               "path": "branches/m-core-p-vs-np/atk_p01-post-mincut-advance-20261001/lean/MCore/Real/P02FiniteDescriptorResidualCore.lean",
+               "commit": "6dfcfe14d8",
+               "at_tip": true,
+               "versions": 2
+              },
+              "line": 101,
+              "schematic": false,
+              "open_hyps": []
+             },
+             {
+              "by": "MCore.Real.P02FiniteDescriptorResidualCore.residual_implies_finiteDescriptorFailure",
+              "kind": "theorem",
+              "grade": "clean",
+              "source": {
+               "repo": "atk-p-vs-np-public",
+               "path": "branches/m-core-p-vs-np/atk_p01-post-mincut-advance-20261001/lean/MCore/Real/P02FiniteDescriptorResidualCore.lean",
+               "commit": "6dfcfe14d8",
+               "at_tip": true,
+               "versions": 2
+              },
+              "line": 67,
+              "schematic": false,
+              "open_hyps": [
+               "P02FiniteDescriptorResidualCore.FiniteDescriptorResidual"
+              ]
+             }
+            ]
+           }
+          ]
          }
         ]
        }
@@ -5011,7 +5044,7 @@
           "source": {
            "repo": "m-core-p-vs-np",
            "path": "lean/MCore/Real/P02UnifiedTheory.lean",
-           "commit": "d17d3af2c6",
+           "commit": "1516c27516",
            "at_tip": false,
            "versions": 1
           },

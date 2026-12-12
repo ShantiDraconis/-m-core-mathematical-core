@@ -1,6 +1,6 @@
 [
  [
-  "0 < δ#?0a232e53",
+  "(⨅ N#?09ee4c95, Defeito wTexto gTexto N#?09ee4c95) = 0",
   [
    "RH"
   ]
@@ -114,9 +114,10 @@
   ]
  ],
  [
-  "BealCoveredControlCertificate Family#?59cd8e65",
+  "BealDarmonMerel.DarmonMerel",
   [
-   "Beal"
+   "Beal",
+   "O2"
   ]
  ],
  [
@@ -126,19 +127,7 @@
   ]
  ],
  [
-  "BealProducerSelector C#?59cd8e65",
-  [
-   "Beal"
-  ]
- ],
- [
   "BealUnifiedClosurePayload",
-  [
-   "Beal"
-  ]
- ],
- [
-  "BealUniversalProducer",
   [
    "Beal"
   ]
@@ -403,30 +392,6 @@
   ]
  ],
  [
-  "OpenMath.ATK_Q1_AllFour",
-  [
-   "Beal"
-  ]
- ],
- [
-  "OpenMath.ATK_Q2_EqualOddPrime",
-  [
-   "Beal"
-  ]
- ],
- [
-  "OpenMath.ATK_Q3_TwoFourPrime",
-  [
-   "Beal"
-  ]
- ],
- [
-  "OpenMath.ATK_Q4_OneFourEqual",
-  [
-   "Beal"
-  ]
- ],
- [
   "P#?bafedd28 ⊆ Ppoly#?bafedd28",
   [
    "PvsNP"
@@ -451,6 +416,30 @@
   ]
  ],
  [
+  "P02ClosureData",
+  [
+   "PvsNP"
+  ]
+ ],
+ [
+  "P02ExactCompilerSemantics.UniformExactCompilerSemantics",
+  [
+   "PvsNP"
+  ]
+ ],
+ [
+  "P02FiniteDescriptorResidualCore.FiniteDescriptorResidual",
+  [
+   "PvsNP"
+  ]
+ ],
+ [
+  "P02G21ExpandedTree.G21SemanticRoot",
+  [
+   "PvsNP"
+  ]
+ ],
+ [
   "P02G21G22Attack.G21Pointwise",
   [
    "PvsNP"
@@ -470,12 +459,6 @@
  ],
  [
   "P02ReducedClosureData",
-  [
-   "PvsNP"
-  ]
- ],
- [
-  "P02SelfCodeExistence.SemanticFixedPointExistence",
   [
    "PvsNP"
   ]
@@ -512,24 +495,6 @@
   ]
  ],
  [
-  "PontesRH.HilbertPolya",
-  [
-   "RH"
-  ]
- ],
- [
-  "PontesRH.PonteDeBruijnNewman",
-  [
-   "RH"
-  ]
- ],
- [
-  "PontesRH.PonteRodgersTao",
-  [
-   "RH"
-  ]
- ],
- [
   "PositiveClosureParameters M#?25850a9b",
   [
    "Hodge"
@@ -543,6 +508,12 @@
  ],
  [
   "Producer#501f6275",
+  [
+   "PvsNP"
+  ]
+ ],
+ [
+  "Producer#e4e398f2",
   [
    "PvsNP"
   ]
@@ -584,6 +555,12 @@
   ]
  ],
  [
+  "RiemannHypothesis#?87955bde ↔ ∀ ε : ℝ, 0 < ε",
+  [
+   "RH"
+  ]
+ ],
+ [
   "RiemannLogDerivative.LogDerivPositivity",
   [
    "RH"
@@ -597,6 +574,18 @@
  ],
  [
   "SAT#?bafedd28 ∉ P#?bafedd28",
+  [
+   "PvsNP"
+  ]
+ ],
+ [
+  "SameInputClosure#22fd10dd",
+  [
+   "PvsNP"
+  ]
+ ],
+ [
+  "SameInputClosure#41d84776",
   [
    "PvsNP"
   ]
@@ -629,6 +618,12 @@
   "TaxaDN σ κ#?93fb6709",
   [
    "RH"
+  ]
+ ],
+ [
+  "TerminalArchitecture",
+  [
+   "PvsNP"
   ]
  ],
  [
@@ -725,6 +720,12 @@
   "∀ r > 0, MassGap.linear_confinement_potential MassGap.string_tension r > 0",
   [
    "YM"
+  ]
+ ],
+ [
+  "∀ ε > 0, ∃ N#?09ee4c95, Defeito wTexto gTexto N#?09ee4c95 < ε",
+  [
+   "RH"
   ]
  ],
  [
