@@ -1,0 +1,86 @@
+name: kernel
+
+# The judge. Builds the Lean project in lean/ against a pinned Mathlib, runs the axiom audit, and
+# writes kernel/report.json to the branch kernel-results, where the M-Core Console reads it.
+# Runs on GitHub-hosted runners, which are free for public repositories.
+
+on:
+  push:
+    branches: [main]
+    paths: ["lean/**", ".github/workflows/kernel.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kernel
+  cancel-in-progress: false
+
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Resolve dependencies and fetch the Mathlib cache
+        run: |
+          lake update
+          lake exe cache get || echo "cache unavailable, building from source"
+
+      - name: Build
+        id: build
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          lake build 2>&1 | tee build.log
+
+      - name: Axiom audit
+        id: audit
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          lake env lean Audit.lean 2>&1 | tee audit.log
+
+      - name: Report
+        if: always()
+        run: |
+          b=$([ "${{ steps.build.outcome }}" = "success" ] && echo 0 || echo 1)
+          a=$([ "${{ steps.audit.outcome }}" = "success" ] && echo 0 || echo 1)
+          python3 kernel_report.py "$b" build.log "$a" audit.log report.json
+
+      - name: Publish the report to kernel-results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          dest="$RUNNER_TEMP/results"
+          if git ls-remote --exit-code "$remote" kernel-results >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch kernel-results "$remote" "$dest"
+          else
+            mkdir -p "$dest" && git -C "$dest" init -q -b kernel-results && git -C "$dest" remote add origin "$remote"
+          fi
+          mkdir -p "$dest/kernel/history"
+          cp report.json "$dest/kernel/report.json"
+          cp report.json "$dest/kernel/history/${GITHUB_SHA}.json"
+          tail -c 200000 build.log > "$dest/kernel/build.log" 2>/dev/null || true
+          cp audit.log "$dest/kernel/audit.log" 2>/dev/null || true
+          cd "$dest"
+          git config user.name "kernel"
+          git config user.email "kernel@users.noreply.github.com"
+          git add -A
+          git commit -q -m "kernel: ${GITHUB_SHA}" || exit 0
+          git push -q origin kernel-results
+
+      - name: Fail when not every theorem is verified
+        run: python3 -c "import json,sys; r=json.load(open('report.json')); sys.exit(0 if r['build']=='success' and r['verified']==r['total'] else 1)"
