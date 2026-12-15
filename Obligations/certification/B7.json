@@ -1,0 +1,15 @@
+{
+ "id": "B7",
+ "role": "bridge",
+ "problem": "Yang–Mills",
+ "status": "PUBLISHED_NOT_FORMALIZED",
+ "signature": null,
+ "statement_prose": "Osterwalder–Schrader reconstruction",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

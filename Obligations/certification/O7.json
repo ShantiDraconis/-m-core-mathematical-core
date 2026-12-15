@@ -1,0 +1,15 @@
+{
+ "id": "O7",
+ "role": "producer",
+ "problem": "BSD",
+ "status": "OPEN_NO_FAITHFUL_SIGNATURE",
+ "signature": null,
+ "statement_prose": "finiteness of Ш and the leading-term formula (OBLIGATIONS.md:95). No faithful Lean signature exists: it needs the linking L3/L4/L5 first.",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

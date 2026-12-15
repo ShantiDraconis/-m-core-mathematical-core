@@ -1,0 +1,53 @@
+{
+ "id": "O1m",
+ "role": "producer",
+ "problem": "RH",
+ "status": "PROVED_EXTERNAL_NOT_REPRODUCED",
+ "signature": {
+  "text": "abbrev O1m : Prop := Filter.Tendsto ATK.Conditional.Riemann.DN Filter.atTop (nhds 0)",
+  "source": {
+   "repo": "-m-core-mathematical-core",
+   "path": "Formalization/Obligations.lean",
+   "line": 32,
+   "commit": "2ecc87a"
+  }
+ },
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "proof",
+   "ref": {
+    "kind": "theorem",
+    "name": "ATK.Terminal.RH.produtor",
+    "statement": "theorem produtor : Filter.Tendsto ATK.Conditional.Riemann.DN Filter.atTop (nhds 0) :=",
+    "clean_file": true,
+    "at_branch_tip": true,
+    "source": {
+     "repo": "M-Core",
+     "path": "atk-kernel/ATK/Terminal/RH.lean",
+     "line": 28,
+     "commit": "d9b83549c9"
+    }
+   },
+   "note": "rests on the external proof lsernau/grh-lean@72fead10"
+  },
+  {
+   "kind": "proof",
+   "ref": {
+    "text": "theorem o1m : O1m := ATK.Terminal.RH.produtor",
+    "source": {
+     "repo": "-m-core-mathematical-core",
+     "path": "Formalization/Obligations.lean",
+     "line": 61,
+     "commit": "2ecc87a"
+    }
+   }
+  }
+ ],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

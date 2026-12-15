@@ -1,0 +1,40 @@
+{
+ "id": "B8",
+ "role": "bridge",
+ "problem": "Beal",
+ "status": "OPEN_PARTIAL",
+ "signature": {
+  "kind": "def",
+  "name": "ATK.BealDarmonMerel.DarmonMerel",
+  "statement": "def DarmonMerel : Prop :=\n  DarmonMerelSq ∧ DarmonMerelCube",
+  "clean_file": true,
+  "at_branch_tip": true,
+  "source": {
+   "repo": "-m-core-mathematical-core",
+   "path": "Formalization/Beal/Recovered/BealDarmonMerel.lean.txt",
+   "line": 51,
+   "commit": "ccf1429d6b"
+  }
+ },
+ "statement_prose": "Darmon–Merel; published, not formalized in general",
+ "witnesses": [
+  {
+   "kind": "partial",
+   "ref": {
+    "name": "MCoreKernel.B8.darmonMerel_sq_of_four_dvd",
+    "source": {
+     "repo": "-m-core-mathematical-core",
+     "path": "lean/MCoreKernel/B8/DarmonMerelSquareFour.lean",
+     "commit": "98658a1"
+    }
+   },
+   "note": "square case with 4 ∣ n, from Mathlib not_fermat_42; not yet linked to the DarmonMerel definition; kernel run pending"
+  }
+ ],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

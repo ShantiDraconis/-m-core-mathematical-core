@@ -1,0 +1,41 @@
+{
+ "id": "B4",
+ "role": "bridge",
+ "problem": "P vs NP",
+ "status": "IN_KERNEL_REPORTED",
+ "signature": {
+  "text": "theorem B4 : ATK.Conditional.PvsNP.CookLevin ATK.ModeloPNP.modeloPNP ATK.ModeloPNP.SAT :=\n  ATK.ObligationsClosed.B4",
+  "source": {
+   "repo": "-m-core-mathematical-core",
+   "path": "Formalization/Obligations.lean",
+   "line": 53,
+   "commit": "2ecc87a"
+  }
+ },
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "proof",
+   "ref": {
+    "kind": "theorem",
+    "name": "ATK.ObligationsClosed.B4",
+    "statement": "theorem B4 : ATK.Conditional.PvsNP.CookLevin ATK.ModeloPNP.modeloPNP ATK.ModeloPNP.SAT :=",
+    "clean_file": true,
+    "at_branch_tip": true,
+    "source": {
+     "repo": "atk-math-core-public",
+     "path": "imports/M-Core/atk-kernel/ATK/ObligationsClosed.lean",
+     "line": 25,
+     "commit": "48c72c4b0b"
+    }
+   },
+   "note": "reported in kernel by M-Core CI (OBLIGATIONS.md); not yet reproduced by the kernel workflow of this repository"
+  }
+ ],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

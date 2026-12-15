@@ -1,0 +1,15 @@
+{
+ "id": "B5",
+ "role": "bridge",
+ "problem": "Hodge",
+ "status": "PUBLISHED_NOT_FORMALIZED",
+ "signature": null,
+ "statement_prose": "Lefschetz (1,1)",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

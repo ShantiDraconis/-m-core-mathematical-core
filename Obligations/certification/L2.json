@@ -1,0 +1,33 @@
+{
+ "id": "L2",
+ "role": "linking",
+ "problem": "P vs NP",
+ "status": "IN_KERNEL_REPORTED",
+ "signature": null,
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "proof",
+   "ref": {
+    "kind": "theorem",
+    "name": "ATK.ModeloPNP.fielL2",
+    "statement": "theorem fielL2 : ATK.Termos.PNP.FielL2 modeloPNP :=",
+    "clean_file": true,
+    "at_branch_tip": true,
+    "source": {
+     "repo": "atk-math-core-public",
+     "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/ModeloPNP.lean",
+     "line": 319,
+     "commit": "2223c9b9db"
+    }
+   },
+   "note": "reported in kernel by M-Core CI (OBLIGATIONS.md); not yet reproduced by the kernel workflow of this repository"
+  }
+ ],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

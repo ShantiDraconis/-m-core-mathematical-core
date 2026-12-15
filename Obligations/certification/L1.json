@@ -1,0 +1,33 @@
+{
+ "id": "L1",
+ "role": "linking",
+ "problem": "Navier–Stokes",
+ "status": "IN_KERNEL_REPORTED",
+ "signature": null,
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "proof",
+   "ref": {
+    "kind": "theorem",
+    "name": "ATK.LigacaoNS.clayA_iff",
+    "statement": "theorem clayA_iff :\n    ATK.Conditional.NavierStokes.ClayStatementA modeloNS ↔\n      ∀ ν : ℝ, 0 < ν → ∀ u₀ : SchwartzMap E3 E3, (∀ x, div u₀ x = 0) →\n        ∃ U P, SolucaoGlobal ν u₀ U P := by",
+    "clean_file": true,
+    "at_branch_tip": true,
+    "source": {
+     "repo": "atk-math-core-public",
+     "path": "branches/M-Core/atk_fracoes-caudas-20261104/atk-kernel/ATK/LigacaoNS.lean",
+     "line": 117,
+     "commit": "2223c9b9db"
+    }
+   },
+   "note": "reported in kernel by M-Core CI (OBLIGATIONS.md); not yet reproduced by the kernel workflow of this repository"
+  }
+ ],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

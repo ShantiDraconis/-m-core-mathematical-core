@@ -1,0 +1,15 @@
+{
+ "id": "O5",
+ "role": "producer",
+ "problem": "Hodge",
+ "status": "OPEN_NO_FAITHFUL_SIGNATURE",
+ "signature": null,
+ "statement_prose": "Hodge classes are algebraic for 2 ≤ p ≤ dim X − 2 (OBLIGATIONS.md:88). No faithful Lean signature exists: it needs the linking L3/L4/L5 first.",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

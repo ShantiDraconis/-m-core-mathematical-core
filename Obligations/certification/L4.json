@@ -1,0 +1,15 @@
+{
+ "id": "L4",
+ "role": "linking",
+ "problem": "BSD",
+ "status": "PARTIAL",
+ "signature": null,
+ "statement_prose": "rank part over WeierstrassCurve.LSeries in M-Core ATK/LigacaoBSD.lean (OBLIGATIONS.md:92)",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "B3",
+ "role": "bridge",
+ "problem": "Navier–Stokes",
+ "status": "IN_KERNEL_REPORTED",
+ "signature": {
+  "text": "theorem B3 : ATK.Conditional.NavierStokes.EnstrophyBlowupCriterion ATK.LigacaoNS.modeloNS :=\n  ATK.ObligationsClosed.B3",
+  "source": {
+   "repo": "-m-core-mathematical-core",
+   "path": "Formalization/Obligations.lean",
+   "line": 50,
+   "commit": "2ecc87a"
+  }
+ },
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "proof",
+   "ref": {
+    "kind": "theorem",
+    "name": "ATK.ObligationsClosed.B3",
+    "statement": "theorem B3 : ATK.Conditional.NavierStokes.EnstrophyBlowupCriterion ATK.LigacaoNS.modeloNS :=",
+    "clean_file": true,
+    "at_branch_tip": true,
+    "source": {
+     "repo": "atk-math-core-public",
+     "path": "imports/M-Core/atk-kernel/ATK/ObligationsClosed.lean",
+     "line": 30,
+     "commit": "48c72c4b0b"
+    }
+   },
+   "note": "reported in kernel by M-Core CI (OBLIGATIONS.md); not yet reproduced by the kernel workflow of this repository"
+  }
+ ],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

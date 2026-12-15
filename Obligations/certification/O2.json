@@ -1,0 +1,37 @@
+{
+ "id": "O2",
+ "role": "producer",
+ "problem": "Beal",
+ "status": "OPEN",
+ "signature": {
+  "text": "abbrev O2 : Prop := ATK.BealFermatDescent.ExclusaoResidualDescida",
+  "source": {
+   "repo": "-m-core-mathematical-core",
+   "path": "Formalization/Obligations.lean",
+   "line": 35,
+   "commit": "2ecc87a"
+  }
+ },
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "equivalence",
+   "ref": {
+    "text": "theorem beal_iff_O2 : ATK.Conditional.Beal.BealConjecture ↔ O2 :=\n  ATK.BealCompleto.beal_incondicional",
+    "source": {
+     "repo": "-m-core-mathematical-core",
+     "path": "Formalization/Obligations.lean",
+     "line": 67,
+     "commit": "2ecc87a"
+    }
+   },
+   "note": "equivalence with Beal, not a proof of O2"
+  }
+ ],
+ "frontier_leaf": "ExclusaoResidualDescida",
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "B9",
+ "role": "bridge",
+ "problem": "RH",
+ "status": "IN_KERNEL_REPORTED",
+ "signature": {
+  "text": "theorem B9 : ATK.BohrLandau.TeoremaBohrLandau := ATK.ObligationsClosed.B9",
+  "source": {
+   "repo": "-m-core-mathematical-core",
+   "path": "Formalization/Obligations.lean",
+   "line": 56,
+   "commit": "2ecc87a"
+  }
+ },
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "proof",
+   "ref": {
+    "kind": "theorem",
+    "name": "ATK.ObligationsClosed.B9",
+    "statement": "theorem B9 : ATK.BohrLandau.TeoremaBohrLandau :=",
+    "clean_file": true,
+    "at_branch_tip": true,
+    "source": {
+     "repo": "atk-math-core-public",
+     "path": "imports/M-Core/atk-kernel/ATK/ObligationsClosed.lean",
+     "line": 41,
+     "commit": "48c72c4b0b"
+    }
+   },
+   "note": "reported in kernel by M-Core CI (OBLIGATIONS.md); not yet reproduced by the kernel workflow of this repository"
+  }
+ ],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

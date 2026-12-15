@@ -1,0 +1,15 @@
+{
+ "id": "O8",
+ "role": "producer",
+ "problem": "Yang–Mills",
+ "status": "OPEN_NO_FAITHFUL_SIGNATURE",
+ "signature": null,
+ "statement_prose": "4D construction for every compact simple group with OS axioms and clustering m > 0 (OBLIGATIONS.md:103). No faithful Lean signature exists: it needs the linking L3/L4/L5 first.",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

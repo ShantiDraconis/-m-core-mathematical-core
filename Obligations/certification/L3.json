@@ -1,0 +1,15 @@
+{
+ "id": "L3",
+ "role": "linking",
+ "problem": "Hodge",
+ "status": "MISSING",
+ "signature": null,
+ "statement_prose": "Mathlib has no rational cohomology with Hodge decomposition for smooth projective varieties (OBLIGATIONS.md:85)",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

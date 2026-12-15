@@ -1,0 +1,37 @@
+{
+ "id": "O3",
+ "role": "producer",
+ "problem": "Navier–Stokes",
+ "status": "OPEN",
+ "signature": {
+  "text": "abbrev O3 : Prop := ATK.Conditional.NavierStokes.EnstrophyAPrioriBound ATK.LigacaoNS.modeloNS",
+  "source": {
+   "repo": "-m-core-mathematical-core",
+   "path": "Formalization/Obligations.lean",
+   "line": 38,
+   "commit": "2ecc87a"
+  }
+ },
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "implication",
+   "ref": {
+    "text": "theorem ns_of_O3 : O3 → ATK.Conditional.NavierStokes.ClayStatementA ATK.LigacaoNS.modeloNS :=\n  ATK.ProducerPropagation.ns_concrete",
+    "source": {
+     "repo": "-m-core-mathematical-core",
+     "path": "Formalization/Obligations.lean",
+     "line": 71,
+     "commit": "2ecc87a"
+    }
+   },
+   "note": "O3 implies the Clay statement A in the faithful model; not a proof of O3"
+  }
+ ],
+ "frontier_leaf": "EnstrophyAPrioriBound modeloNS",
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

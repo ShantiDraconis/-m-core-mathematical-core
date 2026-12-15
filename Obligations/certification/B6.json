@@ -1,0 +1,15 @@
+{
+ "id": "B6",
+ "role": "bridge",
+ "problem": "BSD",
+ "status": "PUBLISHED_NOT_FORMALIZED",
+ "signature": null,
+ "statement_prose": "Gross–Zagier and Kolyvagin (with BCDT)",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

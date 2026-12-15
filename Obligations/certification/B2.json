@@ -1,0 +1,30 @@
+{
+ "id": "B2",
+ "role": "bridge",
+ "problem": "Beal",
+ "status": "PROVED_EXTERNAL_NOT_BUILT",
+ "signature": {
+  "text": "FermatLastTheorem",
+  "source": {
+   "repo": "Mathlib",
+   "path": "Mathlib/NumberTheory/FLT/Basic.lean"
+  }
+ },
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "proof",
+   "ref": {
+    "repo": "anthropics/fermats-last-theorem",
+    "commit": "6e837e7"
+   },
+   "note": "external proof; M-Core atk-fermat; not built here"
+  }
+ ],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

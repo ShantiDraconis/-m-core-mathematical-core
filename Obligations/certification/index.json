@@ -1,0 +1,195 @@
+{
+ "generated_from": {
+  "obligations": "Formalization/Obligations.lean@2ecc87a",
+  "index": "joined index of 54 repositories (2026-12-12)"
+ },
+ "statuses": {
+  "IN_KERNEL_REPORTED": "kernel check reported by M-Core CI, not reproduced here",
+  "PROVED_EXTERNAL_NOT_REPRODUCED": "proved through an external Lean proof, not reproduced here",
+  "PROVED_EXTERNAL_NOT_BUILT": "external Lean proof exists, not built",
+  "OPEN": "no proof anywhere in the index",
+  "OPEN_PARTIAL": "open; an unconditional fragment exists",
+  "OPEN_NO_FAITHFUL_SIGNATURE": "open; no faithful Lean statement yet",
+  "MISSING": "linking not formalized",
+  "PARTIAL": "linking partly formalized",
+  "PUBLISHED_NOT_FORMALIZED": "theorem in the literature, not in Lean"
+ },
+ "obligations": [
+  {
+   "id": "O1m",
+   "role": "producer",
+   "problem": "RH",
+   "status": "PROVED_EXTERNAL_NOT_REPRODUCED",
+   "has_signature": true,
+   "witnesses": 2
+  },
+  {
+   "id": "O2",
+   "role": "producer",
+   "problem": "Beal",
+   "status": "OPEN",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "O3",
+   "role": "producer",
+   "problem": "Navier–Stokes",
+   "status": "OPEN",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "O4",
+   "role": "producer",
+   "problem": "P vs NP",
+   "status": "OPEN",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "O5",
+   "role": "producer",
+   "problem": "Hodge",
+   "status": "OPEN_NO_FAITHFUL_SIGNATURE",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "O6",
+   "role": "producer",
+   "problem": "BSD",
+   "status": "OPEN_NO_FAITHFUL_SIGNATURE",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "O7",
+   "role": "producer",
+   "problem": "BSD",
+   "status": "OPEN_NO_FAITHFUL_SIGNATURE",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "O8",
+   "role": "producer",
+   "problem": "Yang–Mills",
+   "status": "OPEN_NO_FAITHFUL_SIGNATURE",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "L1",
+   "role": "linking",
+   "problem": "Navier–Stokes",
+   "status": "IN_KERNEL_REPORTED",
+   "has_signature": false,
+   "witnesses": 1
+  },
+  {
+   "id": "L2",
+   "role": "linking",
+   "problem": "P vs NP",
+   "status": "IN_KERNEL_REPORTED",
+   "has_signature": false,
+   "witnesses": 1
+  },
+  {
+   "id": "L3",
+   "role": "linking",
+   "problem": "Hodge",
+   "status": "MISSING",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "L4",
+   "role": "linking",
+   "problem": "BSD",
+   "status": "PARTIAL",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "L5",
+   "role": "linking",
+   "problem": "Yang–Mills",
+   "status": "MISSING",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "B1",
+   "role": "bridge",
+   "problem": "RH",
+   "status": "IN_KERNEL_REPORTED",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "B3",
+   "role": "bridge",
+   "problem": "Navier–Stokes",
+   "status": "IN_KERNEL_REPORTED",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "B4",
+   "role": "bridge",
+   "problem": "P vs NP",
+   "status": "IN_KERNEL_REPORTED",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "B9",
+   "role": "bridge",
+   "problem": "RH",
+   "status": "IN_KERNEL_REPORTED",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "B2",
+   "role": "bridge",
+   "problem": "Beal",
+   "status": "PROVED_EXTERNAL_NOT_BUILT",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "B8",
+   "role": "bridge",
+   "problem": "Beal",
+   "status": "OPEN_PARTIAL",
+   "has_signature": true,
+   "witnesses": 1
+  },
+  {
+   "id": "B5",
+   "role": "bridge",
+   "problem": "Hodge",
+   "status": "PUBLISHED_NOT_FORMALIZED",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "B6",
+   "role": "bridge",
+   "problem": "BSD",
+   "status": "PUBLISHED_NOT_FORMALIZED",
+   "has_signature": false,
+   "witnesses": 0
+  },
+  {
+   "id": "B7",
+   "role": "bridge",
+   "problem": "Yang–Mills",
+   "status": "PUBLISHED_NOT_FORMALIZED",
+   "has_signature": false,
+   "witnesses": 0
+  }
+ ]
+}

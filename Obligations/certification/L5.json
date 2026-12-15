@@ -1,0 +1,15 @@
+{
+ "id": "L5",
+ "role": "linking",
+ "problem": "Yang–Mills",
+ "status": "MISSING",
+ "signature": null,
+ "statement_prose": "Osterwalder–Schrader or Wightman axioms and the Hamiltonian spectrum (OBLIGATIONS.md:99)",
+ "witnesses": [],
+ "frontier_leaf": null,
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "O4",
+ "role": "producer",
+ "problem": "P vs NP",
+ "status": "OPEN",
+ "signature": {
+  "text": "abbrev O4 : Prop := ATK.Conditional.PvsNP.SATNotInP ATK.ModeloPNP.modeloPNP ATK.ModeloPNP.SAT",
+  "source": {
+   "repo": "-m-core-mathematical-core",
+   "path": "Formalization/Obligations.lean",
+   "line": 41,
+   "commit": "2ecc87a"
+  }
+ },
+ "statement_prose": null,
+ "witnesses": [
+  {
+   "kind": "implication",
+   "ref": {
+    "text": "theorem pnp_of_O4 : O4 → ATK.Conditional.PvsNP.PneNP ATK.ModeloPNP.modeloPNP :=\n  ATK.ProducerPropagation.pnp_concrete",
+    "source": {
+     "repo": "-m-core-mathematical-core",
+     "path": "Formalization/Obligations.lean",
+     "line": 75,
+     "commit": "2ecc87a"
+    }
+   },
+   "note": "O4 implies P ≠ NP in the faithful model; not a proof of O4"
+  }
+ ],
+ "frontier_leaf": "SATNotInP modeloPNP SAT",
+ "kernel": {
+  "workflow": ".github/workflows/kernel.yml",
+  "report": "kernel-results:kernel/report.json",
+  "verified_here": false
+ }
+}
