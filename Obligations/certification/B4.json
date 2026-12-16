@@ -36,6 +36,20 @@
  "kernel": {
   "workflow": ".github/workflows/kernel.yml",
   "report": "kernel-results:kernel/report.json",
-  "verified_here": false
+  "verified_here": false,
+  "reproduction": {
+   "by_reference": {
+    "package": "ATK",
+    "repo": "M-Core",
+    "subdir": "atk-kernel",
+    "commit": "d8e59bee3c42"
+   },
+   "module": "lean/MCoreKernel/Reproduce.lean",
+   "audit": "lean/Audit.lean",
+   "constants": [
+    "ATK.ObligationsClosed.B4"
+   ],
+   "note": "compiled from the pinned M-Core source; status changes only with kernel/report.json"
+  }
  }
 }
