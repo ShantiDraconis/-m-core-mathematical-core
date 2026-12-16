@@ -57,6 +57,7 @@ jobs:
           b=$([ "${{ steps.build.outcome }}" = "success" ] && echo 0 || echo 1)
           a=$([ "${{ steps.audit.outcome }}" = "success" ] && echo 0 || echo 1)
           python3 kernel_report.py "$b" build.log "$a" audit.log report.json
+          python3 ../Obligations/certification/gate.py report.json > gate.json
 
       - name: Publish the report to kernel-results
         if: always()
@@ -72,6 +73,7 @@ jobs:
           fi
           mkdir -p "$dest/kernel/history"
           cp report.json "$dest/kernel/report.json"
+          cp gate.json "$dest/kernel/gate.json"
           cp report.json "$dest/kernel/history/${GITHUB_SHA}.json"
           tail -c 200000 build.log > "$dest/kernel/build.log" 2>/dev/null || true
           cp audit.log "$dest/kernel/audit.log" 2>/dev/null || true
