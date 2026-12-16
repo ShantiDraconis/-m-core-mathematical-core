@@ -25,13 +25,49 @@
     "source": {
      "repo": "-m-core-mathematical-core",
      "path": "lean/MCoreKernel/B8/DarmonMerelSquareFour.lean",
-     "commit": "98658a1"
+     "commit": "pending"
     }
    },
-   "note": "square case with 4 ∣ n, from Mathlib not_fermat_42; not yet linked to the DarmonMerel definition; kernel run pending"
+   "note": "square case, every n with 4 ∣ n, from Mathlib not_fermat_42"
+  },
+  {
+   "kind": "partial",
+   "ref": {
+    "name": "MCoreKernel.B8.darmonMerel_cube_of_three_dvd",
+    "source": {
+     "repo": "-m-core-mathematical-core",
+     "path": "lean/MCoreKernel/B8/DarmonMerelResidual.lean",
+     "commit": "pending"
+    }
+   },
+   "note": "cube case, every n with 3 ∣ n, from Mathlib fermatLastTheoremThree"
+  },
+  {
+   "kind": "reduction",
+   "ref": {
+    "name": "MCoreKernel.B8.darmonMerelSq_iff_residual",
+    "source": {
+     "repo": "-m-core-mathematical-core",
+     "path": "lean/MCoreKernel/B8/DarmonMerelResidual.lean",
+     "commit": "pending"
+    }
+   },
+   "note": "DarmonMerelSq ↔ DarmonMerelSqResidual (exponents not divisible by 4); definitions copied verbatim"
+  },
+  {
+   "kind": "reduction",
+   "ref": {
+    "name": "MCoreKernel.B8.darmonMerelCube_iff_residual",
+    "source": {
+     "repo": "-m-core-mathematical-core",
+     "path": "lean/MCoreKernel/B8/DarmonMerelResidual.lean",
+     "commit": "pending"
+    }
+   },
+   "note": "DarmonMerelCube ↔ DarmonMerelCubeResidual (exponents not divisible by 3)"
   }
  ],
- "frontier_leaf": null,
+ "frontier_leaf": "DarmonMerelSqResidual ∧ DarmonMerelCubeResidual",
  "kernel": {
   "workflow": ".github/workflows/kernel.yml",
   "report": "kernel-results:kernel/report.json",
