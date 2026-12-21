@@ -15,6 +15,10 @@ accepted by the Lean kernel using only `propext`, `Classical.choice` and `Quot.s
 `sorry`. A parametric line also needs its linking (L1–L5) closed. The judge is
 `atk-kernel/scripts/universal_green.py` in M-Core.
 
+## Vector state
+
+[veritas/ESTADO.md](veritas/ESTADO.md) gives each obligation and each line as a vector (pro, contra) in percent, reported as true / false / coexistent / nothing, computed by `veritas/veritas_estado.py` from M-Core `obligations.json` and `terminal_gates.json`. It measures certification, not likelihood, and it does not change the green criterion above. The logic is in [Formalization/Foundations/Veritas.lean](Formalization/Foundations/Veritas.lean) (Lean core, not compiled in this round).
+
 ## Summary
 
 | Line | Linking | Bridges | Producer | Gate |
